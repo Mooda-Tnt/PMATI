@@ -554,3 +554,419 @@ This query evaluates the completeness of selected issue-management fields by cla
   }
 ]
 ```
+
+## Field Completeness Assessment of Candidate Security-Related Issues
+
+This query evaluates the completeness of selected issue-management fields for issues identified as potentially security-related through keyword-based filtering. It classifies field values as populated, empty, null, or missing and calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent empirical analysis.
+
+```
+[
+  {
+    "$match":
+    {
+      "$or":
+      [
+        {
+          "fields.summary":
+          {
+            "$regex": "security|vulnerab|CVE-|CWE-|exploit|\\bXSS\\b|\\bCSRF\\b|injection|attack|zero-day|\\bRCE\\b",
+            "$options": "i"
+          }
+        },
+        {
+          "fields.description":
+          {
+            "$regex": "security|vulnerab|CVE-|CWE-|exploit|\\bXSS\\b|\\bCSRF\\b|injection|attack|zero-day|\\bRCE\\b",
+            "$options": "i"
+          }
+        },
+        {
+          "fields.labels":
+          {
+            "$regex": "security|vulnerab|CVE-|CWE-|exploit|\\bXSS\\b|\\bCSRF\\b|injection|attack|zero-day|\\bRCE\\b",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "$project":
+    {
+      "assessment":
+      [
+        {
+          "field": "priority",
+          "value": "$fields.priority",
+          "type": { "$type": "$fields.priority" }
+        },
+        {
+          "field": "fixVersions",
+          "value": "$fields.fixVersions",
+          "type": { "$type": "$fields.fixVersions" }
+        },
+        {
+          "field": "created",
+          "value": "$fields.created",
+          "type": { "$type": "$fields.created" }
+        },
+        {
+          "field": "resolutiondate",
+          "value": "$fields.resolutiondate",
+          "type": { "$type": "$fields.resolutiondate" }
+        },
+        {
+          "field": "resolution.name",
+          "value": "$fields.resolution.name",
+          "type": { "$type": "$fields.resolution.name" }
+        },
+        {
+          "field": "assignee",
+          "value": "$fields.assignee",
+          "type": { "$type": "$fields.assignee" }
+        },
+        {
+          "field": "changelog.histories",
+          "value": "$changelog.histories",
+          "type": { "$type": "$changelog.histories" }
+        }
+      ]
+    }
+  },
+  {
+    "$unwind": "$assessment"
+  },
+  {
+    "$set":
+    {
+      "status":
+      {
+        "$switch":
+        {
+          "branches":
+          [
+            {
+              "case":
+              {
+                "$eq": ["$assessment.type", "missing"]
+              },
+              "then": "missing"
+            },
+            {
+              "case":
+              {
+                "$eq": ["$assessment.type", "null"]
+              },
+              "then": "null"
+            },
+            {
+              "case":
+              {
+                "$in": ["$assessment.value", ["", [], {}]]
+              },
+              "then": "empty"
+            }
+          ],
+          "default": "populated"
+        }
+      }
+    }
+  },
+  {
+    "$group":
+    {
+      "_id": "$assessment.field",
+      "totalIssues": { "$sum": 1 },
+      "populated":
+      {
+        "$sum":
+        {
+          "$cond":
+          [
+            { "$eq": ["$status", "populated"] },
+            1,
+            0
+          ]
+        }
+      },
+      "empty":
+      {
+        "$sum":
+        {
+          "$cond":
+          [
+            { "$eq": ["$status", "empty"] },
+            1,
+            0
+          ]
+        }
+      },
+      "null":
+      {
+        "$sum":
+        {
+          "$cond":
+          [
+            { "$eq": ["$status", "null"] },
+            1,
+            0
+          ]
+        }
+      },
+      "missing":
+      {
+        "$sum":
+        {
+          "$cond":
+          [
+            { "$eq": ["$status", "missing"] },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project":
+    {
+      "_id": 0,
+      "repository": { "$literal": "Sonatype" },
+      "field": "$_id",
+      "totalIssues": 1,
+      "populated": 1,
+      "empty": 1,
+      "null": 1,
+      "missing": 1,
+      "fillingRatio":
+      {
+        "$round":
+        [
+          {
+            "$multiply":
+            [
+              { "$divide": ["$populated", "$totalIssues"] },
+              100
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort":
+    {
+      "field": 1
+    }
+  }
+]
+```
+
+## Field Completeness Assessment of Candidate Non-Security-Related Issues
+
+This query evaluates the completeness of selected issue-management fields for issues that do not match the predefined security-related keywords. It classifies field values as populated, empty, null, or missing and calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent comparative empirical analysis.
+
+```
+[
+  {
+    "$match":
+    {
+      "$nor":
+      [
+        {
+          "fields.summary":
+          {
+            "$regex": "security|vulnerab|CVE-|CWE-|exploit|\\bXSS\\b|\\bCSRF\\b|injection|attack|zero-day|\\bRCE\\b",
+            "$options": "i"
+          }
+        },
+        {
+          "fields.description":
+          {
+            "$regex": "security|vulnerab|CVE-|CWE-|exploit|\\bXSS\\b|\\bCSRF\\b|injection|attack|zero-day|\\bRCE\\b",
+            "$options": "i"
+          }
+        },
+        {
+          "fields.labels":
+          {
+            "$regex": "security|vulnerab|CVE-|CWE-|exploit|\\bXSS\\b|\\bCSRF\\b|injection|attack|zero-day|\\bRCE\\b",
+            "$options": "i"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "$project":
+    {
+      "assessment":
+      [
+        {
+          "field": "priority",
+          "value": "$fields.priority",
+          "type": { "$type": "$fields.priority" }
+        },
+        {
+          "field": "fixVersions",
+          "value": "$fields.fixVersions",
+          "type": { "$type": "$fields.fixVersions" }
+        },
+        {
+          "field": "created",
+          "value": "$fields.created",
+          "type": { "$type": "$fields.created" }
+        },
+        {
+          "field": "resolutiondate",
+          "value": "$fields.resolutiondate",
+          "type": { "$type": "$fields.resolutiondate" }
+        },
+        {
+          "field": "resolution.name",
+          "value": "$fields.resolution.name",
+          "type": { "$type": "$fields.resolution.name" }
+        },
+        {
+          "field": "assignee",
+          "value": "$fields.assignee",
+          "type": { "$type": "$fields.assignee" }
+        },
+        {
+          "field": "changelog.histories",
+          "value": "$changelog.histories",
+          "type": { "$type": "$changelog.histories" }
+        }
+      ]
+    }
+  },
+  {
+    "$unwind": "$assessment"
+  },
+  {
+    "$set":
+    {
+      "status":
+      {
+        "$switch":
+        {
+          "branches":
+          [
+            {
+              "case":
+              {
+                "$eq": ["$assessment.type", "missing"]
+              },
+              "then": "missing"
+            },
+            {
+              "case":
+              {
+                "$eq": ["$assessment.type", "null"]
+              },
+              "then": "null"
+            },
+            {
+              "case":
+              {
+                "$in": ["$assessment.value", ["", [], {}]]
+              },
+              "then": "empty"
+            }
+          ],
+          "default": "populated"
+        }
+      }
+    }
+  },
+  {
+    "$group":
+    {
+      "_id": "$assessment.field",
+      "totalIssues": { "$sum": 1 },
+      "populated":
+      {
+        "$sum":
+        {
+          "$cond":
+          [
+            { "$eq": ["$status", "populated"] },
+            1,
+            0
+          ]
+        }
+      },
+      "empty":
+      {
+        "$sum":
+        {
+          "$cond":
+          [
+            { "$eq": ["$status", "empty"] },
+            1,
+            0
+          ]
+        }
+      },
+      "null":
+      {
+        "$sum":
+        {
+          "$cond":
+          [
+            { "$eq": ["$status", "null"] },
+            1,
+            0
+          ]
+        }
+      },
+      "missing":
+      {
+        "$sum":
+        {
+          "$cond":
+          [
+            { "$eq": ["$status", "missing"] },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project":
+    {
+      "_id": 0,
+      "repository": { "$literal": "Sonatype" },
+      "field": "$_id",
+      "totalIssues": 1,
+      "populated": 1,
+      "empty": 1,
+      "null": 1,
+      "missing": 1,
+      "fillingRatio":
+      {
+        "$round":
+        [
+          {
+            "$multiply":
+            [
+              { "$divide": ["$populated", "$totalIssues"] },
+              100
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort":
+    {
+      "field": 1
+    }
+  }
+]
+```
