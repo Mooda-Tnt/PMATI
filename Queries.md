@@ -421,6 +421,16 @@ This query evaluates the completeness of selected issue-management fields by cla
           "field": "changelog.histories",
           "value": "$changelog.histories",
           "type": { "$type": "$changelog.histories" }
+        },
+        {
+          "field": "timeoriginalestimate",
+          "value": "$fields.timeoriginalestimate",
+          "type": { "$type": "$fields.timeoriginalestimate" }
+        },
+        {
+          "field": "timespent",
+          "value": "$fields.timespent",
+          "type": { "$type": "$fields.timespent" }
         }
       ]
     }
