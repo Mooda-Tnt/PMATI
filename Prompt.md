@@ -15,7 +15,7 @@ The definition of each category is provided under the Categories section. Each c
 **Category description:** The issue is explicitly framed as a security problem or security-related task. It may contain a security-related label, reference a specific CVE identifier, or explicitly mention a security vulnerability by name. The security-related nature of the issue is directly stated rather than inferred from its technical details or potential consequences.
 
 **Category examples:**
-- [security vulnerability] Cross-Site Scripting (XSS) vulnerability
+- [security vulnerability] Cross-Site Scripting (XSS) vulnerability.
 - CVE-2025-57803 claims to be patched in ImageMagick 7.1.2-2, but the fix is incomplete and ineffective. The latest version 7.1.2-5 remains vulnerable to the same integer overflow attack.
 - A heap buffer overflow in load_image_data() (kitty/kitty/graphics.c) allows any process that can write to the terminal's stdin to crash Kitty immediately.
 - A TOCTOU vulnerability exists in the SUID binary /usr/bin/mount from util-linux.
