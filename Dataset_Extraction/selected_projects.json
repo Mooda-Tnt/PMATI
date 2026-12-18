@@ -1,1 +1,2802 @@
-
+{
+  "Spring": [
+    {
+      "projectName": "Spring Security",
+      "projectKey": "SEC",
+      "securityCandidates": 1748,
+      "otherIssues": 1402,
+      "candidateRate": 55.49,
+      "issueCount": 3150
+    },
+    {
+      "projectName": "Spring Framework",
+      "projectKey": "SPR",
+      "securityCandidates": 1139,
+      "otherIssues": 16274,
+      "candidateRate": 6.54,
+      "issueCount": 17413
+    },
+    {
+      "projectName": "Spring Tool Suite",
+      "projectKey": "STS",
+      "securityCandidates": 177,
+      "otherIssues": 4230,
+      "candidateRate": 4.02,
+      "issueCount": 4407
+    },
+    {
+      "projectName": "Spring Web Services",
+      "projectKey": "SWS",
+      "securityCandidates": 166,
+      "otherIssues": 875,
+      "candidateRate": 15.95,
+      "issueCount": 1041
+    },
+    {
+      "projectName": "Spring Roo",
+      "projectKey": "ROO",
+      "securityCandidates": 153,
+      "otherIssues": 3834,
+      "candidateRate": 3.84,
+      "issueCount": 3987
+    },
+    {
+      "projectName": "Spring Security OAuth",
+      "projectKey": "SECOAUTH",
+      "securityCandidates": 129,
+      "otherIssues": 309,
+      "candidateRate": 29.45,
+      "issueCount": 438
+    },
+    {
+      "projectName": "Spring Data REST",
+      "projectKey": "DATAREST",
+      "securityCandidates": 96,
+      "otherIssues": 1469,
+      "candidateRate": 6.13,
+      "issueCount": 1565
+    },
+    {
+      "projectName": "Spring XD",
+      "projectKey": "XD",
+      "securityCandidates": 89,
+      "otherIssues": 3618,
+      "candidateRate": 2.4,
+      "issueCount": 3707
+    },
+    {
+      "projectName": "Spring Web Flow",
+      "projectKey": "SWF",
+      "securityCandidates": 85,
+      "otherIssues": 1583,
+      "candidateRate": 5.1,
+      "issueCount": 1668
+    },
+    {
+      "projectName": "Spring Integration",
+      "projectKey": "INT",
+      "securityCandidates": 79,
+      "otherIssues": 4415,
+      "candidateRate": 1.76,
+      "issueCount": 4494
+    },
+    {
+      "projectName": "SX Spring Security Extension",
+      "projectKey": "SES",
+      "securityCandidates": 79,
+      "otherIssues": 94,
+      "candidateRate": 45.66,
+      "issueCount": 173
+    },
+    {
+      "projectName": "Spring IDE",
+      "projectKey": "IDE",
+      "securityCandidates": 62,
+      "otherIssues": 1324,
+      "candidateRate": 4.47,
+      "issueCount": 1386
+    },
+    {
+      "projectName": "Spring Data JPA",
+      "projectKey": "DATAJPA",
+      "securityCandidates": 54,
+      "otherIssues": 1633,
+      "candidateRate": 3.2,
+      "issueCount": 1687
+    },
+    {
+      "projectName": "Spring Data Commons",
+      "projectKey": "DATACMNS",
+      "securityCandidates": 46,
+      "otherIssues": 1735,
+      "candidateRate": 2.58,
+      "issueCount": 1781
+    },
+    {
+      "projectName": "Spring OSGi",
+      "projectKey": "OSGI",
+      "securityCandidates": 41,
+      "otherIssues": 774,
+      "candidateRate": 5.03,
+      "issueCount": 815
+    },
+    {
+      "projectName": "Spring Social",
+      "projectKey": "SOCIAL",
+      "securityCandidates": 39,
+      "otherIssues": 411,
+      "candidateRate": 8.67,
+      "issueCount": 450
+    },
+    {
+      "projectName": "Spring Batch",
+      "projectKey": "BATCH",
+      "securityCandidates": 39,
+      "otherIssues": 2559,
+      "candidateRate": 1.5,
+      "issueCount": 2598
+    },
+    {
+      "projectName": "Greenhouse",
+      "projectKey": "GREENHOUSE",
+      "securityCandidates": 35,
+      "otherIssues": 524,
+      "candidateRate": 6.26,
+      "issueCount": 559
+    },
+    {
+      "projectName": "Spring Data MongoDB",
+      "projectKey": "DATAMONGO",
+      "securityCandidates": 34,
+      "otherIssues": 2556,
+      "candidateRate": 1.31,
+      "issueCount": 2590
+    },
+    {
+      "projectName": "Spring.NET",
+      "projectKey": "SPRNET",
+      "securityCandidates": 33,
+      "otherIssues": 1504,
+      "candidateRate": 2.15,
+      "issueCount": 1537
+    },
+    {
+      "projectName": "Spring Data GemFire",
+      "projectKey": "SGF",
+      "securityCandidates": 32,
+      "otherIssues": 885,
+      "candidateRate": 3.49,
+      "issueCount": 917
+    },
+    {
+      "projectName": "Spring Data Neo4j",
+      "projectKey": "DATAGRAPH",
+      "securityCandidates": 29,
+      "otherIssues": 1436,
+      "candidateRate": 1.98,
+      "issueCount": 1465
+    },
+    {
+      "projectName": "Spring LDAP",
+      "projectKey": "LDAP",
+      "securityCandidates": 23,
+      "otherIssues": 317,
+      "candidateRate": 6.76,
+      "issueCount": 340
+    },
+    {
+      "projectName": "Spring for Apache Hadoop",
+      "projectKey": "SHDP",
+      "securityCandidates": 22,
+      "otherIssues": 561,
+      "candidateRate": 3.77,
+      "issueCount": 583
+    },
+    {
+      "projectName": "Spring JavaConfig",
+      "projectKey": "SJC",
+      "securityCandidates": 20,
+      "otherIssues": 219,
+      "candidateRate": 8.37,
+      "issueCount": 239
+    }
+  ],
+  "Jira": [
+    {
+      "projectName": "Jira Server and Data Center",
+      "projectKey": "JRASERVER",
+      "securityCandidates": 3046,
+      "otherIssues": 44179,
+      "candidateRate": 6.45,
+      "issueCount": 47225
+    },
+    {
+      "projectName": "Confluence Server and Data Center",
+      "projectKey": "CONFSERVER",
+      "securityCandidates": 2302,
+      "otherIssues": 41608,
+      "candidateRate": 5.24,
+      "issueCount": 43910
+    },
+    {
+      "projectName": "Bamboo",
+      "projectKey": "BAM",
+      "securityCandidates": 1065,
+      "otherIssues": 13560,
+      "candidateRate": 7.28,
+      "issueCount": 14625
+    },
+    {
+      "projectName": "Jira Cloud",
+      "projectKey": "JRACLOUD",
+      "securityCandidates": 1062,
+      "otherIssues": 26854,
+      "candidateRate": 3.8,
+      "issueCount": 27916
+    },
+    {
+      "projectName": "Confluence Cloud",
+      "projectKey": "CONFCLOUD",
+      "securityCandidates": 687,
+      "otherIssues": 24428,
+      "candidateRate": 2.74,
+      "issueCount": 25115
+    },
+    {
+      "projectName": "Bitbucket Server",
+      "projectKey": "BSERV",
+      "securityCandidates": 439,
+      "otherIssues": 7446,
+      "candidateRate": 5.57,
+      "issueCount": 7885
+    },
+    {
+      "projectName": "Crowd",
+      "projectKey": "CWD",
+      "securityCandidates": 386,
+      "otherIssues": 4021,
+      "candidateRate": 8.76,
+      "issueCount": 4407
+    },
+    {
+      "projectName": "Jira Software Server and Data Center",
+      "projectKey": "JSWSERVER",
+      "securityCandidates": 342,
+      "otherIssues": 12931,
+      "candidateRate": 2.58,
+      "issueCount": 13273
+    },
+    {
+      "projectName": "Bitbucket Cloud",
+      "projectKey": "BCLOUD",
+      "securityCandidates": 342,
+      "otherIssues": 20010,
+      "candidateRate": 1.68,
+      "issueCount": 20352
+    },
+    {
+      "projectName": "FishEye",
+      "projectKey": "FE",
+      "securityCandidates": 301,
+      "otherIssues": 5260,
+      "candidateRate": 5.41,
+      "issueCount": 5561
+    },
+    {
+      "projectName": "Atlassian Cloud",
+      "projectKey": "CLOUD",
+      "securityCandidates": 274,
+      "otherIssues": 7481,
+      "candidateRate": 3.53,
+      "issueCount": 7755
+    },
+    {
+      "projectName": "Crucible",
+      "projectKey": "CRUC",
+      "securityCandidates": 244,
+      "otherIssues": 6521,
+      "candidateRate": 3.61,
+      "issueCount": 6765
+    },
+    {
+      "projectName": "Jira Service Management Server and Data Center",
+      "projectKey": "JSDSERVER",
+      "securityCandidates": 242,
+      "otherIssues": 6653,
+      "candidateRate": 3.51,
+      "issueCount": 6895
+    },
+    {
+      "projectName": "Jira Software Cloud",
+      "projectKey": "JSWCLOUD",
+      "securityCandidates": 177,
+      "otherIssues": 12556,
+      "candidateRate": 1.39,
+      "issueCount": 12733
+    },
+    {
+      "projectName": "Jira Service Management Cloud",
+      "projectKey": "JSDCLOUD",
+      "securityCandidates": 169,
+      "otherIssues": 6723,
+      "candidateRate": 2.45,
+      "issueCount": 6892
+    },
+    {
+      "projectName": "Sourcetree for Windows",
+      "projectKey": "SRCTREEWIN",
+      "securityCandidates": 125,
+      "otherIssues": 9521,
+      "candidateRate": 1.3,
+      "issueCount": 9646
+    },
+    {
+      "projectName": "Sourcetree For Mac",
+      "projectKey": "SRCTREE",
+      "securityCandidates": 114,
+      "otherIssues": 5178,
+      "candidateRate": 2.15,
+      "issueCount": 5292
+    },
+    {
+      "projectName": "Identity",
+      "projectKey": "ID",
+      "securityCandidates": 82,
+      "otherIssues": 1228,
+      "candidateRate": 6.26,
+      "issueCount": 1310
+    },
+    {
+      "projectName": "Atlassian Access",
+      "projectKey": "ACCESS",
+      "securityCandidates": 71,
+      "otherIssues": 456,
+      "candidateRate": 13.47,
+      "issueCount": 527
+    },
+    {
+      "projectName": "Advanced Roadmaps",
+      "projectKey": "JPOSERVER",
+      "securityCandidates": 53,
+      "otherIssues": 2127,
+      "candidateRate": 2.43,
+      "issueCount": 2180
+    },
+    {
+      "projectName": "atlassian-seraph",
+      "projectKey": "SER",
+      "securityCandidates": 47,
+      "otherIssues": 130,
+      "candidateRate": 26.55,
+      "issueCount": 177
+    },
+    {
+      "projectName": "Clover",
+      "projectKey": "CLOV",
+      "securityCandidates": 35,
+      "otherIssues": 1466,
+      "candidateRate": 2.33,
+      "issueCount": 1501
+    }
+  ],
+  "Apache": [
+    {
+      "projectName": "Ambari",
+      "projectKey": "AMBARI",
+      "securityCandidates": 1821,
+      "otherIssues": 23563,
+      "candidateRate": 7.17,
+      "issueCount": 25384
+    },
+    {
+      "projectName": "Hive",
+      "projectKey": "HIVE",
+      "securityCandidates": 1240,
+      "otherIssues": 24491,
+      "candidateRate": 4.82,
+      "issueCount": 25731
+    },
+    {
+      "projectName": "Hadoop Common",
+      "projectKey": "HADOOP",
+      "securityCandidates": 1020,
+      "otherIssues": 14777,
+      "candidateRate": 6.46,
+      "issueCount": 15797
+    },
+    {
+      "projectName": "CXF",
+      "projectKey": "CXF",
+      "securityCandidates": 1014,
+      "otherIssues": 7517,
+      "candidateRate": 11.89,
+      "issueCount": 8531
+    },
+    {
+      "projectName": "aardvark",
+      "projectKey": "AAR",
+      "securityCandidates": 965,
+      "otherIssues": 8142,
+      "candidateRate": 10.6,
+      "issueCount": 9107
+    },
+    {
+      "projectName": "Geode",
+      "projectKey": "GEODE",
+      "securityCandidates": 875,
+      "otherIssues": 9030,
+      "candidateRate": 8.83,
+      "issueCount": 9905
+    },
+    {
+      "projectName": "HBase",
+      "projectKey": "HBASE",
+      "securityCandidates": 842,
+      "otherIssues": 25579,
+      "candidateRate": 3.19,
+      "issueCount": 26421
+    },
+    {
+      "projectName": "Solr",
+      "projectKey": "SOLR",
+      "securityCandidates": 814,
+      "otherIssues": 14890,
+      "candidateRate": 5.18,
+      "issueCount": 15704
+    },
+    {
+      "projectName": "Spark",
+      "projectKey": "SPARK",
+      "securityCandidates": 808,
+      "otherIssues": 36635,
+      "candidateRate": 2.16,
+      "issueCount": 37443
+    },
+    {
+      "projectName": "Hadoop HDFS",
+      "projectKey": "HDFS",
+      "securityCandidates": 759,
+      "otherIssues": 14829,
+      "candidateRate": 4.87,
+      "issueCount": 15588
+    },
+    {
+      "projectName": "Hadoop YARN",
+      "projectKey": "YARN",
+      "securityCandidates": 647,
+      "otherIssues": 10122,
+      "candidateRate": 6.01,
+      "issueCount": 10769
+    },
+    {
+      "projectName": "Apache NiFi",
+      "projectKey": "NIFI",
+      "securityCandidates": 604,
+      "otherIssues": 8895,
+      "candidateRate": 6.36,
+      "issueCount": 9499
+    },
+    {
+      "projectName": "Kafka",
+      "projectKey": "KAFKA",
+      "securityCandidates": 569,
+      "otherIssues": 11743,
+      "candidateRate": 4.62,
+      "issueCount": 12312
+    },
+    {
+      "projectName": "Flink",
+      "projectKey": "FLINK",
+      "securityCandidates": 562,
+      "otherIssues": 24930,
+      "candidateRate": 2.2,
+      "issueCount": 25492
+    },
+    {
+      "projectName": "NetBeans",
+      "projectKey": "NETBEANS",
+      "securityCandidates": 538,
+      "otherIssues": 5617,
+      "candidateRate": 8.74,
+      "issueCount": 6155
+    },
+    {
+      "projectName": "Jackrabbit Oak",
+      "projectKey": "OAK",
+      "securityCandidates": 533,
+      "otherIssues": 9079,
+      "candidateRate": 5.55,
+      "issueCount": 9612
+    },
+    {
+      "projectName": "Derby",
+      "projectKey": "DERBY",
+      "securityCandidates": 532,
+      "otherIssues": 6591,
+      "candidateRate": 7.47,
+      "issueCount": 7123
+    },
+    {
+      "projectName": "ActiveMQ",
+      "projectKey": "AMQ",
+      "securityCandidates": 487,
+      "otherIssues": 7053,
+      "candidateRate": 6.46,
+      "issueCount": 7540
+    },
+    {
+      "projectName": "OFBiz",
+      "projectKey": "OFBIZ",
+      "securityCandidates": 478,
+      "otherIssues": 11992,
+      "candidateRate": 3.83,
+      "issueCount": 12470
+    },
+    {
+      "projectName": "Cassandra",
+      "projectKey": "CASSANDRA",
+      "securityCandidates": 463,
+      "otherIssues": 16652,
+      "candidateRate": 2.71,
+      "issueCount": 17115
+    },
+    {
+      "projectName": "Camel",
+      "projectKey": "CAMEL",
+      "securityCandidates": 441,
+      "otherIssues": 16950,
+      "candidateRate": 2.54,
+      "issueCount": 17391
+    },
+    {
+      "projectName": "Hadoop Map/Reduce",
+      "projectKey": "MAPREDUCE",
+      "securityCandidates": 417,
+      "otherIssues": 6630,
+      "candidateRate": 5.92,
+      "issueCount": 7047
+    },
+    {
+      "projectName": "Sling",
+      "projectKey": "SLING",
+      "securityCandidates": 412,
+      "otherIssues": 10599,
+      "candidateRate": 3.74,
+      "issueCount": 11011
+    },
+    {
+      "projectName": "Apache Drill",
+      "projectKey": "DRILL",
+      "securityCandidates": 411,
+      "otherIssues": 7658,
+      "candidateRate": 5.09,
+      "issueCount": 8069
+    },
+    {
+      "projectName": "Qpid",
+      "projectKey": "QPID",
+      "securityCandidates": 399,
+      "otherIssues": 8066,
+      "candidateRate": 4.71,
+      "issueCount": 8465
+    },
+    {
+      "projectName": "Harmony",
+      "projectKey": "HARMONY",
+      "securityCandidates": 389,
+      "otherIssues": 6287,
+      "candidateRate": 5.83,
+      "issueCount": 6676
+    },
+    {
+      "projectName": "Apache Ozone",
+      "projectKey": "HDDS",
+      "securityCandidates": 381,
+      "otherIssues": 5740,
+      "candidateRate": 6.22,
+      "issueCount": 6121
+    },
+    {
+      "projectName": "Ignite",
+      "projectKey": "IGNITE",
+      "securityCandidates": 358,
+      "otherIssues": 15836,
+      "candidateRate": 2.21,
+      "issueCount": 16194
+    },
+    {
+      "projectName": "Ranger",
+      "projectKey": "RANGER",
+      "securityCandidates": 356,
+      "otherIssues": 3211,
+      "candidateRate": 9.98,
+      "issueCount": 3567
+    },
+    {
+      "projectName": "Axis2",
+      "projectKey": "AXIS2",
+      "securityCandidates": 348,
+      "otherIssues": 5570,
+      "candidateRate": 5.88,
+      "issueCount": 5918
+    },
+    {
+      "projectName": "WSS4J",
+      "projectKey": "WSS",
+      "securityCandidates": 347,
+      "otherIssues": 337,
+      "candidateRate": 50.73,
+      "issueCount": 684
+    },
+    {
+      "projectName": "Karaf",
+      "projectKey": "KARAF",
+      "securityCandidates": 333,
+      "otherIssues": 6812,
+      "candidateRate": 4.66,
+      "issueCount": 7145
+    },
+    {
+      "projectName": "Felix",
+      "projectKey": "FELIX",
+      "securityCandidates": 308,
+      "otherIssues": 6084,
+      "candidateRate": 4.82,
+      "issueCount": 6392
+    },
+    {
+      "projectName": "Infrastructure",
+      "projectKey": "INFRA",
+      "securityCandidates": 305,
+      "otherIssues": 15472,
+      "candidateRate": 1.93,
+      "issueCount": 15777
+    },
+    {
+      "projectName": "TomEE",
+      "projectKey": "TOMEE",
+      "securityCandidates": 301,
+      "otherIssues": 3070,
+      "candidateRate": 8.93,
+      "issueCount": 3371
+    },
+    {
+      "projectName": "IMPALA",
+      "projectKey": "IMPALA",
+      "securityCandidates": 297,
+      "otherIssues": 10734,
+      "candidateRate": 2.69,
+      "issueCount": 11031
+    },
+    {
+      "projectName": "Mesos",
+      "projectKey": "MESOS",
+      "securityCandidates": 289,
+      "otherIssues": 9908,
+      "candidateRate": 2.83,
+      "issueCount": 10197
+    },
+    {
+      "projectName": "Accumulo",
+      "projectKey": "ACCUMULO",
+      "securityCandidates": 287,
+      "otherIssues": 4458,
+      "candidateRate": 6.05,
+      "issueCount": 4745
+    },
+    {
+      "projectName": "Zeppelin",
+      "projectKey": "ZEPPELIN",
+      "securityCandidates": 283,
+      "otherIssues": 5331,
+      "candidateRate": 5.04,
+      "issueCount": 5614
+    },
+    {
+      "projectName": "Kylin",
+      "projectKey": "KYLIN",
+      "securityCandidates": 268,
+      "otherIssues": 4721,
+      "candidateRate": 5.37,
+      "issueCount": 4989
+    },
+    {
+      "projectName": "Struts 2",
+      "projectKey": "WW",
+      "securityCandidates": 266,
+      "otherIssues": 4827,
+      "candidateRate": 5.22,
+      "issueCount": 5093
+    },
+    {
+      "projectName": "Wicket",
+      "projectKey": "WICKET",
+      "securityCandidates": 263,
+      "otherIssues": 6670,
+      "candidateRate": 3.79,
+      "issueCount": 6933
+    },
+    {
+      "projectName": "Jetspeed 2",
+      "projectKey": "JS2",
+      "securityCandidates": 237,
+      "otherIssues": 1117,
+      "candidateRate": 17.5,
+      "issueCount": 1354
+    },
+    {
+      "projectName": "Groovy",
+      "projectKey": "GROOVY",
+      "securityCandidates": 227,
+      "otherIssues": 9960,
+      "candidateRate": 2.23,
+      "issueCount": 10187
+    },
+    {
+      "projectName": "Apache Flex",
+      "projectKey": "FLEX",
+      "securityCandidates": 225,
+      "otherIssues": 35165,
+      "candidateRate": 0.64,
+      "issueCount": 35390
+    },
+    {
+      "projectName": "Rampart",
+      "projectKey": "RAMPART",
+      "securityCandidates": 220,
+      "otherIssues": 222,
+      "candidateRate": 49.77,
+      "issueCount": 442
+    },
+    {
+      "projectName": "Apache Cordova",
+      "projectKey": "CB",
+      "securityCandidates": 218,
+      "otherIssues": 13789,
+      "candidateRate": 1.56,
+      "issueCount": 14007
+    },
+    {
+      "projectName": "Apache Knox",
+      "projectKey": "KNOX",
+      "securityCandidates": 216,
+      "otherIssues": 2478,
+      "candidateRate": 8.02,
+      "issueCount": 2694
+    },
+    {
+      "projectName": "ActiveMQ Artemis",
+      "projectKey": "ARTEMIS",
+      "securityCandidates": 211,
+      "otherIssues": 3360,
+      "candidateRate": 5.91,
+      "issueCount": 3571
+    },
+    {
+      "projectName": "Shiro",
+      "projectKey": "SHIRO",
+      "securityCandidates": 208,
+      "otherIssues": 630,
+      "candidateRate": 24.82,
+      "issueCount": 838
+    },
+    {
+      "projectName": "Oozie",
+      "projectKey": "OOZIE",
+      "securityCandidates": 204,
+      "otherIssues": 3442,
+      "candidateRate": 5.6,
+      "issueCount": 3646
+    },
+    {
+      "projectName": "OpenWebBeans",
+      "projectKey": "OWB",
+      "securityCandidates": 197,
+      "otherIssues": 1196,
+      "candidateRate": 14.14,
+      "issueCount": 1393
+    },
+    {
+      "projectName": "Apache Storm",
+      "projectKey": "STORM",
+      "securityCandidates": 197,
+      "otherIssues": 3565,
+      "candidateRate": 5.24,
+      "issueCount": 3762
+    },
+    {
+      "projectName": "ZooKeeper",
+      "projectKey": "ZOOKEEPER",
+      "securityCandidates": 190,
+      "otherIssues": 4073,
+      "candidateRate": 4.46,
+      "issueCount": 4263
+    },
+    {
+      "projectName": "Jackrabbit Content Repository",
+      "projectKey": "JCR",
+      "securityCandidates": 189,
+      "otherIssues": 4441,
+      "candidateRate": 4.08,
+      "issueCount": 4630
+    },
+    {
+      "projectName": "Apache Airflow",
+      "projectKey": "AIRFLOW",
+      "securityCandidates": 189,
+      "otherIssues": 6849,
+      "candidateRate": 2.69,
+      "issueCount": 7038
+    },
+    {
+      "projectName": "OpenEJB",
+      "projectKey": "OPENEJB",
+      "securityCandidates": 185,
+      "otherIssues": 1861,
+      "candidateRate": 9.04,
+      "issueCount": 2046
+    },
+    {
+      "projectName": "Atlas",
+      "projectKey": "ATLAS",
+      "securityCandidates": 182,
+      "otherIssues": 4287,
+      "candidateRate": 4.07,
+      "issueCount": 4469
+    },
+    {
+      "projectName": "Apache Tez",
+      "projectKey": "TEZ",
+      "securityCandidates": 168,
+      "otherIssues": 4179,
+      "candidateRate": 3.86,
+      "issueCount": 4347
+    },
+    {
+      "projectName": "Shindig",
+      "projectKey": "SHINDIG",
+      "securityCandidates": 156,
+      "otherIssues": 1823,
+      "candidateRate": 7.88,
+      "issueCount": 1979
+    },
+    {
+      "projectName": "Sqoop (Retired)",
+      "projectKey": "SQOOP",
+      "securityCandidates": 155,
+      "otherIssues": 2997,
+      "candidateRate": 4.92,
+      "issueCount": 3152
+    },
+    {
+      "projectName": "Pig",
+      "projectKey": "PIG",
+      "securityCandidates": 155,
+      "otherIssues": 5183,
+      "candidateRate": 2.9,
+      "issueCount": 5338
+    },
+    {
+      "projectName": "Tuscany",
+      "projectKey": "TUSCANY",
+      "securityCandidates": 155,
+      "otherIssues": 3927,
+      "candidateRate": 3.8,
+      "issueCount": 4082
+    },
+    {
+      "projectName": "Maven",
+      "projectKey": "MNG",
+      "securityCandidates": 155,
+      "otherIssues": 5891,
+      "candidateRate": 2.56,
+      "issueCount": 6046
+    },
+    {
+      "projectName": "PDFBox",
+      "projectKey": "PDFBOX",
+      "securityCandidates": 153,
+      "otherIssues": 5194,
+      "candidateRate": 2.86,
+      "issueCount": 5347
+    },
+    {
+      "projectName": "Falcon",
+      "projectKey": "FALCON",
+      "securityCandidates": 149,
+      "otherIssues": 2194,
+      "candidateRate": 6.36,
+      "issueCount": 2343
+    },
+    {
+      "projectName": "Archiva",
+      "projectKey": "MRM",
+      "securityCandidates": 149,
+      "otherIssues": 1844,
+      "candidateRate": 7.48,
+      "issueCount": 1993
+    },
+    {
+      "projectName": "Log4j 2",
+      "projectKey": "LOG4J2",
+      "securityCandidates": 145,
+      "otherIssues": 3159,
+      "candidateRate": 4.39,
+      "issueCount": 3304
+    },
+    {
+      "projectName": "jclouds",
+      "projectKey": "JCLOUDS",
+      "securityCandidates": 143,
+      "otherIssues": 1447,
+      "candidateRate": 8.99,
+      "issueCount": 1590
+    },
+    {
+      "projectName": "Phoenix",
+      "projectKey": "PHOENIX",
+      "securityCandidates": 143,
+      "otherIssues": 6450,
+      "candidateRate": 2.17,
+      "issueCount": 6593
+    },
+    {
+      "projectName": "DeltaSpike",
+      "projectKey": "DELTASPIKE",
+      "securityCandidates": 143,
+      "otherIssues": 1247,
+      "candidateRate": 10.29,
+      "issueCount": 1390
+    },
+    {
+      "projectName": "James Server",
+      "projectKey": "JAMES",
+      "securityCandidates": 142,
+      "otherIssues": 3469,
+      "candidateRate": 3.93,
+      "issueCount": 3611
+    },
+    {
+      "projectName": "Isis",
+      "projectKey": "ISIS",
+      "securityCandidates": 140,
+      "otherIssues": 2792,
+      "candidateRate": 4.77,
+      "issueCount": 2932
+    },
+    {
+      "projectName": "ServiceMix",
+      "projectKey": "SM",
+      "securityCandidates": 138,
+      "otherIssues": 4170,
+      "candidateRate": 3.2,
+      "issueCount": 4308
+    },
+    {
+      "projectName": "Axis",
+      "projectKey": "AXIS",
+      "securityCandidates": 134,
+      "otherIssues": 2784,
+      "candidateRate": 4.59,
+      "issueCount": 2918
+    },
+    {
+      "projectName": "MyFaces Core",
+      "projectKey": "MYFACES",
+      "securityCandidates": 130,
+      "otherIssues": 3924,
+      "candidateRate": 3.21,
+      "issueCount": 4054
+    },
+    {
+      "projectName": "Tapestry 5",
+      "projectKey": "TAP5",
+      "securityCandidates": 129,
+      "otherIssues": 2567,
+      "candidateRate": 4.78,
+      "issueCount": 2696
+    },
+    {
+      "projectName": "Tika",
+      "projectKey": "TIKA",
+      "securityCandidates": 128,
+      "otherIssues": 3505,
+      "candidateRate": 3.52,
+      "issueCount": 3633
+    },
+    {
+      "projectName": "Beam",
+      "projectKey": "BEAM",
+      "securityCandidates": 128,
+      "otherIssues": 13469,
+      "candidateRate": 0.94,
+      "issueCount": 13597
+    },
+    {
+      "projectName": "Airavata",
+      "projectKey": "AIRAVATA",
+      "securityCandidates": 128,
+      "otherIssues": 3410,
+      "candidateRate": 3.62,
+      "issueCount": 3538
+    },
+    {
+      "projectName": "Aries",
+      "projectKey": "ARIES",
+      "securityCandidates": 126,
+      "otherIssues": 1930,
+      "candidateRate": 6.13,
+      "issueCount": 2056
+    },
+    {
+      "projectName": "Continuum",
+      "projectKey": "CONTINUUM",
+      "securityCandidates": 125,
+      "otherIssues": 2599,
+      "candidateRate": 4.59,
+      "issueCount": 2724
+    },
+    {
+      "projectName": "HttpComponents HttpClient",
+      "projectKey": "HTTPCLIENT",
+      "securityCandidates": 108,
+      "otherIssues": 2008,
+      "candidateRate": 5.1,
+      "issueCount": 2116
+    },
+    {
+      "projectName": "Apache Roller",
+      "projectKey": "ROL",
+      "securityCandidates": 106,
+      "otherIssues": 2029,
+      "candidateRate": 4.96,
+      "issueCount": 2135
+    },
+    {
+      "projectName": "Geronimo",
+      "projectKey": "GERONIMO",
+      "securityCandidates": 104,
+      "otherIssues": 678,
+      "candidateRate": 13.3,
+      "issueCount": 782
+    },
+    {
+      "projectName": "Lucene - Core",
+      "projectKey": "LUCENE",
+      "securityCandidates": 104,
+      "otherIssues": 10209,
+      "candidateRate": 1.01,
+      "issueCount": 10313
+    },
+    {
+      "projectName": "Sentry (Retired)",
+      "projectKey": "SENTRY",
+      "securityCandidates": 103,
+      "otherIssues": 2461,
+      "candidateRate": 4.02,
+      "issueCount": 2564
+    },
+    {
+      "projectName": "Apache Trafodion (Retired)",
+      "projectKey": "TRAFODION",
+      "securityCandidates": 102,
+      "otherIssues": 3235,
+      "candidateRate": 3.06,
+      "issueCount": 3337
+    },
+    {
+      "projectName": "Flume",
+      "projectKey": "FLUME",
+      "securityCandidates": 101,
+      "otherIssues": 3279,
+      "candidateRate": 2.99,
+      "issueCount": 3380
+    },
+    {
+      "projectName": "Guacamole",
+      "projectKey": "GUACAMOLE",
+      "securityCandidates": 101,
+      "otherIssues": 1384,
+      "candidateRate": 6.8,
+      "issueCount": 1485
+    },
+    {
+      "projectName": "CouchDB",
+      "projectKey": "COUCHDB",
+      "securityCandidates": 99,
+      "otherIssues": 3193,
+      "candidateRate": 3.01,
+      "issueCount": 3292
+    },
+    {
+      "projectName": "ManifoldCF",
+      "projectKey": "CONNECTORS",
+      "securityCandidates": 98,
+      "otherIssues": 1591,
+      "candidateRate": 5.8,
+      "issueCount": 1689
+    },
+    {
+      "projectName": "Directory ApacheDS",
+      "projectKey": "DIRSERVER",
+      "securityCandidates": 98,
+      "otherIssues": 2180,
+      "candidateRate": 4.3,
+      "issueCount": 2278
+    },
+    {
+      "projectName": "Santuario",
+      "projectKey": "SANTUARIO",
+      "securityCandidates": 96,
+      "otherIssues": 112,
+      "candidateRate": 46.15,
+      "issueCount": 208
+    },
+    {
+      "projectName": "Tapestry",
+      "projectKey": "TAPESTRY",
+      "securityCandidates": 91,
+      "otherIssues": 2408,
+      "candidateRate": 3.64,
+      "issueCount": 2499
+    },
+    {
+      "projectName": "Jetspeed",
+      "projectKey": "JS1",
+      "securityCandidates": 90,
+      "otherIssues": 479,
+      "candidateRate": 15.82,
+      "issueCount": 569
+    },
+    {
+      "projectName": "JSPWiki",
+      "projectKey": "JSPWIKI",
+      "securityCandidates": 89,
+      "otherIssues": 961,
+      "candidateRate": 8.48,
+      "issueCount": 1050
+    },
+    {
+      "projectName": "Kudu",
+      "projectKey": "KUDU",
+      "securityCandidates": 88,
+      "otherIssues": 3106,
+      "candidateRate": 2.76,
+      "issueCount": 3194
+    },
+    {
+      "projectName": "OpenJPA",
+      "projectKey": "OPENJPA",
+      "securityCandidates": 88,
+      "otherIssues": 2808,
+      "candidateRate": 3.04,
+      "issueCount": 2896
+    },
+    {
+      "projectName": "Thrift",
+      "projectKey": "THRIFT",
+      "securityCandidates": 86,
+      "otherIssues": 5404,
+      "candidateRate": 1.57,
+      "issueCount": 5490
+    },
+    {
+      "projectName": "Metron (Retired)",
+      "projectKey": "METRON",
+      "securityCandidates": 84,
+      "otherIssues": 2265,
+      "candidateRate": 3.58,
+      "issueCount": 2349
+    },
+    {
+      "projectName": "Bigtop",
+      "projectKey": "BIGTOP",
+      "securityCandidates": 81,
+      "otherIssues": 3541,
+      "candidateRate": 2.24,
+      "issueCount": 3622
+    },
+    {
+      "projectName": "Struts 1",
+      "projectKey": "STR",
+      "securityCandidates": 81,
+      "otherIssues": 2928,
+      "candidateRate": 2.69,
+      "issueCount": 3009
+    },
+    {
+      "projectName": "Cayenne",
+      "projectKey": "CAY",
+      "securityCandidates": 78,
+      "otherIssues": 2636,
+      "candidateRate": 2.87,
+      "issueCount": 2714
+    },
+    {
+      "projectName": "Syncope",
+      "projectKey": "SYNCOPE",
+      "securityCandidates": 77,
+      "otherIssues": 1573,
+      "candidateRate": 4.67,
+      "issueCount": 1650
+    },
+    {
+      "projectName": "CarbonData",
+      "projectKey": "CARBONDATA",
+      "securityCandidates": 76,
+      "otherIssues": 4240,
+      "candidateRate": 1.76,
+      "issueCount": 4316
+    },
+    {
+      "projectName": "MyFaces Trinidad",
+      "projectKey": "TRINIDAD",
+      "securityCandidates": 76,
+      "otherIssues": 2485,
+      "candidateRate": 2.97,
+      "issueCount": 2561
+    },
+    {
+      "projectName": "Traffic Server",
+      "projectKey": "TS",
+      "securityCandidates": 75,
+      "otherIssues": 5028,
+      "candidateRate": 1.47,
+      "issueCount": 5103
+    },
+    {
+      "projectName": "Apache Fineract",
+      "projectKey": "FINERACT",
+      "securityCandidates": 75,
+      "otherIssues": 1401,
+      "candidateRate": 5.08,
+      "issueCount": 1476
+    },
+    {
+      "projectName": "MINA SSHD",
+      "projectKey": "SSHD",
+      "securityCandidates": 74,
+      "otherIssues": 1161,
+      "candidateRate": 5.99,
+      "issueCount": 1235
+    },
+    {
+      "projectName": "Nutch",
+      "projectKey": "NUTCH",
+      "securityCandidates": 73,
+      "otherIssues": 2836,
+      "candidateRate": 2.51,
+      "issueCount": 2909
+    },
+    {
+      "projectName": "Slider",
+      "projectKey": "SLIDER",
+      "securityCandidates": 72,
+      "otherIssues": 1193,
+      "candidateRate": 5.69,
+      "issueCount": 1265
+    },
+    {
+      "projectName": "Clerezza",
+      "projectKey": "CLEREZZA",
+      "securityCandidates": 71,
+      "otherIssues": 998,
+      "candidateRate": 6.64,
+      "issueCount": 1069
+    },
+    {
+      "projectName": "Eagle (Retired)",
+      "projectKey": "EAGLE",
+      "securityCandidates": 69,
+      "otherIssues": 1028,
+      "candidateRate": 6.29,
+      "issueCount": 1097
+    },
+    {
+      "projectName": "Brooklyn",
+      "projectKey": "BROOKLYN",
+      "securityCandidates": 68,
+      "otherIssues": 560,
+      "candidateRate": 10.83,
+      "issueCount": 628
+    },
+    {
+      "projectName": "Apache Arrow",
+      "projectKey": "ARROW",
+      "securityCandidates": 68,
+      "otherIssues": 15060,
+      "candidateRate": 0.45,
+      "issueCount": 15128
+    },
+    {
+      "projectName": "Apache Jena",
+      "projectKey": "JENA",
+      "securityCandidates": 65,
+      "otherIssues": 2173,
+      "candidateRate": 2.9,
+      "issueCount": 2238
+    },
+    {
+      "projectName": "TinkerPop",
+      "projectKey": "TINKERPOP",
+      "securityCandidates": 60,
+      "otherIssues": 2621,
+      "candidateRate": 2.24,
+      "issueCount": 2681
+    },
+    {
+      "projectName": "Geronimo-Devtools",
+      "projectKey": "GERONIMODEVTOOLS",
+      "securityCandidates": 59,
+      "otherIssues": 747,
+      "candidateRate": 7.32,
+      "issueCount": 806
+    },
+    {
+      "projectName": "Openmeetings",
+      "projectKey": "OPENMEETINGS",
+      "securityCandidates": 58,
+      "otherIssues": 2660,
+      "candidateRate": 2.13,
+      "issueCount": 2718
+    },
+    {
+      "projectName": "Calcite",
+      "projectKey": "CALCITE",
+      "securityCandidates": 56,
+      "otherIssues": 4912,
+      "candidateRate": 1.13,
+      "issueCount": 4968
+    },
+    {
+      "projectName": "ServiceMix 4",
+      "projectKey": "SMX4",
+      "securityCandidates": 54,
+      "otherIssues": 1851,
+      "candidateRate": 2.83,
+      "issueCount": 1905
+    },
+    {
+      "projectName": "Livy",
+      "projectKey": "LIVY",
+      "securityCandidates": 54,
+      "otherIssues": 787,
+      "candidateRate": 6.42,
+      "issueCount": 841
+    },
+    {
+      "projectName": "Subversion",
+      "projectKey": "SVN",
+      "securityCandidates": 54,
+      "otherIssues": 4464,
+      "candidateRate": 1.2,
+      "issueCount": 4518
+    },
+    {
+      "projectName": "Apache HAWQ",
+      "projectKey": "HAWQ",
+      "securityCandidates": 53,
+      "otherIssues": 1755,
+      "candidateRate": 2.93,
+      "issueCount": 1808
+    },
+    {
+      "projectName": "Apache Hop",
+      "projectKey": "HOP",
+      "securityCandidates": 53,
+      "otherIssues": 2105,
+      "candidateRate": 2.46,
+      "issueCount": 2158
+    },
+    {
+      "projectName": "Libcloud",
+      "projectKey": "LIBCLOUD",
+      "securityCandidates": 52,
+      "otherIssues": 993,
+      "candidateRate": 4.98,
+      "issueCount": 1045
+    },
+    {
+      "projectName": "REEF",
+      "projectKey": "REEF",
+      "securityCandidates": 52,
+      "otherIssues": 2013,
+      "candidateRate": 2.52,
+      "issueCount": 2065
+    },
+    {
+      "projectName": "Cocoon",
+      "projectKey": "COCOON",
+      "securityCandidates": 52,
+      "otherIssues": 2312,
+      "candidateRate": 2.2,
+      "issueCount": 2364
+    },
+    {
+      "projectName": "Rave",
+      "projectKey": "RAVE",
+      "securityCandidates": 52,
+      "otherIssues": 1234,
+      "candidateRate": 4.04,
+      "issueCount": 1286
+    },
+    {
+      "projectName": "Synapse",
+      "projectKey": "SYNAPSE",
+      "securityCandidates": 50,
+      "otherIssues": 1070,
+      "candidateRate": 4.46,
+      "issueCount": 1120
+    },
+    {
+      "projectName": "jUDDI",
+      "projectKey": "JUDDI",
+      "securityCandidates": 49,
+      "otherIssues": 963,
+      "candidateRate": 4.84,
+      "issueCount": 1012
+    },
+    {
+      "projectName": "ServiceMix Components",
+      "projectKey": "SMXCOMP",
+      "securityCandidates": 49,
+      "otherIssues": 923,
+      "candidateRate": 5.04,
+      "issueCount": 972
+    },
+    {
+      "projectName": "Chemistry",
+      "projectKey": "CMIS",
+      "securityCandidates": 48,
+      "otherIssues": 1048,
+      "candidateRate": 4.38,
+      "issueCount": 1096
+    },
+    {
+      "projectName": "Axis2-C",
+      "projectKey": "AXIS2C",
+      "securityCandidates": 48,
+      "otherIssues": 1644,
+      "candidateRate": 2.84,
+      "issueCount": 1692
+    },
+    {
+      "projectName": "Maven Surefire",
+      "projectKey": "SUREFIRE",
+      "securityCandidates": 47,
+      "otherIssues": 1911,
+      "candidateRate": 2.4,
+      "issueCount": 1958
+    },
+    {
+      "projectName": "Qpid Proton",
+      "projectKey": "PROTON",
+      "securityCandidates": 46,
+      "otherIssues": 2426,
+      "candidateRate": 1.86,
+      "issueCount": 2472
+    },
+    {
+      "projectName": "Batik",
+      "projectKey": "BATIK",
+      "securityCandidates": 45,
+      "otherIssues": 1272,
+      "candidateRate": 3.42,
+      "issueCount": 1317
+    },
+    {
+      "projectName": "Mahout",
+      "projectKey": "MAHOUT",
+      "securityCandidates": 45,
+      "otherIssues": 2076,
+      "candidateRate": 2.12,
+      "issueCount": 2121
+    },
+    {
+      "projectName": "Apache Avro",
+      "projectKey": "AVRO",
+      "securityCandidates": 44,
+      "otherIssues": 3228,
+      "candidateRate": 1.34,
+      "issueCount": 3272
+    },
+    {
+      "projectName": "SystemDS",
+      "projectKey": "SYSTEMDS",
+      "securityCandidates": 43,
+      "otherIssues": 3076,
+      "candidateRate": 1.38,
+      "issueCount": 3119
+    },
+    {
+      "projectName": "MyFaces Tomahawk",
+      "projectKey": "TOMAHAWK",
+      "securityCandidates": 43,
+      "otherIssues": 1640,
+      "candidateRate": 2.55,
+      "issueCount": 1683
+    },
+    {
+      "projectName": "Directory Studio",
+      "projectKey": "DIRSTUDIO",
+      "securityCandidates": 42,
+      "otherIssues": 1235,
+      "candidateRate": 3.29,
+      "issueCount": 1277
+    },
+    {
+      "projectName": "Apache Submarine",
+      "projectKey": "SUBMARINE",
+      "securityCandidates": 42,
+      "otherIssues": 1129,
+      "candidateRate": 3.59,
+      "issueCount": 1171
+    },
+    {
+      "projectName": "River",
+      "projectKey": "RIVER",
+      "securityCandidates": 41,
+      "otherIssues": 426,
+      "candidateRate": 8.78,
+      "issueCount": 467
+    },
+    {
+      "projectName": "Rampart/C",
+      "projectKey": "RAMPARTC",
+      "securityCandidates": 41,
+      "otherIssues": 118,
+      "candidateRate": 25.79,
+      "issueCount": 159
+    },
+    {
+      "projectName": "HCatalog",
+      "projectKey": "HCATALOG",
+      "securityCandidates": 40,
+      "otherIssues": 609,
+      "candidateRate": 6.16,
+      "issueCount": 649
+    },
+    {
+      "projectName": "Log4net",
+      "projectKey": "LOG4NET",
+      "securityCandidates": 40,
+      "otherIssues": 640,
+      "candidateRate": 5.88,
+      "issueCount": 680
+    },
+    {
+      "projectName": "MyFaces Tobago",
+      "projectKey": "TOBAGO",
+      "securityCandidates": 40,
+      "otherIssues": 2051,
+      "candidateRate": 1.91,
+      "issueCount": 2091
+    },
+    {
+      "projectName": "Stratos",
+      "projectKey": "STRATOS",
+      "securityCandidates": 39,
+      "otherIssues": 1623,
+      "candidateRate": 2.35,
+      "issueCount": 1662
+    },
+    {
+      "projectName": "Giraph",
+      "projectKey": "GIRAPH",
+      "securityCandidates": 38,
+      "otherIssues": 1214,
+      "candidateRate": 3.04,
+      "issueCount": 1252
+    },
+    {
+      "projectName": "Apache Hudi",
+      "projectKey": "HUDI",
+      "securityCandidates": 37,
+      "otherIssues": 3135,
+      "candidateRate": 1.17,
+      "issueCount": 3172
+    },
+    {
+      "projectName": "Pluto",
+      "projectKey": "PLUTO",
+      "securityCandidates": 36,
+      "otherIssues": 756,
+      "candidateRate": 4.55,
+      "issueCount": 792
+    },
+    {
+      "projectName": "UIMA",
+      "projectKey": "UIMA",
+      "securityCandidates": 36,
+      "otherIssues": 6365,
+      "candidateRate": 0.56,
+      "issueCount": 6401
+    },
+    {
+      "projectName": "Qpid Dispatch",
+      "projectKey": "DISPATCH",
+      "securityCandidates": 35,
+      "otherIssues": 2267,
+      "candidateRate": 1.52,
+      "issueCount": 2302
+    },
+    {
+      "projectName": "XWork",
+      "projectKey": "XW",
+      "securityCandidates": 35,
+      "otherIssues": 1093,
+      "candidateRate": 3.1,
+      "issueCount": 1128
+    },
+    {
+      "projectName": "Xerces2-J",
+      "projectKey": "XERCESJ",
+      "securityCandidates": 34,
+      "otherIssues": 1691,
+      "candidateRate": 1.97,
+      "issueCount": 1725
+    },
+    {
+      "projectName": "Olingo",
+      "projectKey": "OLINGO",
+      "securityCandidates": 34,
+      "otherIssues": 1518,
+      "candidateRate": 2.19,
+      "issueCount": 1552
+    },
+    {
+      "projectName": "Tamaya",
+      "projectKey": "TAMAYA",
+      "securityCandidates": 33,
+      "otherIssues": 381,
+      "candidateRate": 7.97,
+      "issueCount": 414
+    },
+    {
+      "projectName": "CXF Distributed OSGi",
+      "projectKey": "DOSGI",
+      "securityCandidates": 33,
+      "otherIssues": 245,
+      "candidateRate": 11.87,
+      "issueCount": 278
+    },
+    {
+      "projectName": "Apache Taverna",
+      "projectKey": "TAVERNA",
+      "securityCandidates": 33,
+      "otherIssues": 1030,
+      "candidateRate": 3.1,
+      "issueCount": 1063
+    },
+    {
+      "projectName": "MINA",
+      "projectKey": "DIRMINA",
+      "securityCandidates": 32,
+      "otherIssues": 1082,
+      "candidateRate": 2.87,
+      "issueCount": 1114
+    },
+    {
+      "projectName": "Aurora",
+      "projectKey": "AURORA",
+      "securityCandidates": 32,
+      "otherIssues": 1938,
+      "candidateRate": 1.62,
+      "issueCount": 1970
+    },
+    {
+      "projectName": "Axiom",
+      "projectKey": "AXIOM",
+      "securityCandidates": 32,
+      "otherIssues": 474,
+      "candidateRate": 6.32,
+      "issueCount": 506
+    },
+    {
+      "projectName": "Click",
+      "projectKey": "CLK",
+      "securityCandidates": 32,
+      "otherIssues": 772,
+      "candidateRate": 3.98,
+      "issueCount": 804
+    },
+    {
+      "projectName": "CXF-Fediz",
+      "projectKey": "FEDIZ",
+      "securityCandidates": 32,
+      "otherIssues": 220,
+      "candidateRate": 12.7,
+      "issueCount": 252
+    },
+    {
+      "projectName": "Stanbol (Retired)",
+      "projectKey": "STANBOL",
+      "securityCandidates": 31,
+      "otherIssues": 1442,
+      "candidateRate": 2.1,
+      "issueCount": 1473
+    },
+    {
+      "projectName": "FtpServer",
+      "projectKey": "FTPSERVER",
+      "securityCandidates": 31,
+      "otherIssues": 468,
+      "candidateRate": 6.21,
+      "issueCount": 499
+    },
+    {
+      "projectName": "Samza",
+      "projectKey": "SAMZA",
+      "securityCandidates": 31,
+      "otherIssues": 2683,
+      "candidateRate": 1.14,
+      "issueCount": 2714
+    },
+    {
+      "projectName": "ODE",
+      "projectKey": "ODE",
+      "securityCandidates": 30,
+      "otherIssues": 1048,
+      "candidateRate": 2.78,
+      "issueCount": 1078
+    },
+    {
+      "projectName": "MyFaces CODI",
+      "projectKey": "EXTCDI",
+      "securityCandidates": 27,
+      "otherIssues": 290,
+      "candidateRate": 8.52,
+      "issueCount": 317
+    },
+    {
+      "projectName": "Apache ServiceComb",
+      "projectKey": "SCB",
+      "securityCandidates": 27,
+      "otherIssues": 2299,
+      "candidateRate": 1.16,
+      "issueCount": 2326
+    },
+    {
+      "projectName": "Apache Gobblin",
+      "projectKey": "GOBBLIN",
+      "securityCandidates": 26,
+      "otherIssues": 1565,
+      "candidateRate": 1.63,
+      "issueCount": 1591
+    },
+    {
+      "projectName": "Apache Whirr (retired)",
+      "projectKey": "WHIRR",
+      "securityCandidates": 26,
+      "otherIssues": 728,
+      "candidateRate": 3.45,
+      "issueCount": 754
+    },
+    {
+      "projectName": "FORTRESS",
+      "projectKey": "FC",
+      "securityCandidates": 26,
+      "otherIssues": 279,
+      "candidateRate": 8.52,
+      "issueCount": 305
+    },
+    {
+      "projectName": "Apache Apex Core",
+      "projectKey": "APEXCORE",
+      "securityCandidates": 26,
+      "otherIssues": 756,
+      "candidateRate": 3.32,
+      "issueCount": 782
+    },
+    {
+      "projectName": "Beehive",
+      "projectKey": "BEEHIVE",
+      "securityCandidates": 25,
+      "otherIssues": 1206,
+      "candidateRate": 2.03,
+      "issueCount": 1231
+    },
+    {
+      "projectName": "Ivy",
+      "projectKey": "IVY",
+      "securityCandidates": 25,
+      "otherIssues": 1598,
+      "candidateRate": 1.54,
+      "issueCount": 1623
+    },
+    {
+      "projectName": "Apache IoTDB",
+      "projectKey": "IOTDB",
+      "securityCandidates": 25,
+      "otherIssues": 2240,
+      "candidateRate": 1.1,
+      "issueCount": 2265
+    },
+    {
+      "projectName": "Directory Kerberos",
+      "projectKey": "DIRKRB",
+      "securityCandidates": 24,
+      "otherIssues": 723,
+      "candidateRate": 3.21,
+      "issueCount": 747
+    },
+    {
+      "projectName": "Commons Daemon",
+      "projectKey": "DAEMON",
+      "securityCandidates": 24,
+      "otherIssues": 412,
+      "candidateRate": 5.5,
+      "issueCount": 436
+    },
+    {
+      "projectName": "Tajo (Retired)",
+      "projectKey": "TAJO",
+      "securityCandidates": 24,
+      "otherIssues": 2159,
+      "candidateRate": 1.1,
+      "issueCount": 2183
+    },
+    {
+      "projectName": "Apache NiFi MiNiFi C++",
+      "projectKey": "MINIFICPP",
+      "securityCandidates": 24,
+      "otherIssues": 1683,
+      "candidateRate": 1.41,
+      "issueCount": 1707
+    },
+    {
+      "projectName": "FOP",
+      "projectKey": "FOP",
+      "securityCandidates": 23,
+      "otherIssues": 3017,
+      "candidateRate": 0.76,
+      "issueCount": 3040
+    },
+    {
+      "projectName": "Marmotta (Retired)",
+      "projectKey": "MARMOTTA",
+      "securityCandidates": 23,
+      "otherIssues": 657,
+      "candidateRate": 3.38,
+      "issueCount": 680
+    },
+    {
+      "projectName": "NiFi Registry - MOVED TO NIFI PROJECT",
+      "projectKey": "NIFIREG",
+      "securityCandidates": 23,
+      "otherIssues": 303,
+      "candidateRate": 7.06,
+      "issueCount": 326
+    },
+    {
+      "projectName": "VCL",
+      "projectKey": "VCL",
+      "securityCandidates": 22,
+      "otherIssues": 1100,
+      "candidateRate": 1.96,
+      "issueCount": 1122
+    },
+    {
+      "projectName": "OODT",
+      "projectKey": "OODT",
+      "securityCandidates": 21,
+      "otherIssues": 1019,
+      "candidateRate": 2.02,
+      "issueCount": 1040
+    },
+    {
+      "projectName": "Velocity",
+      "projectKey": "VELOCITY",
+      "securityCandidates": 21,
+      "otherIssues": 865,
+      "candidateRate": 2.37,
+      "issueCount": 886
+    },
+    {
+      "projectName": "Daffodil",
+      "projectKey": "DAFFODIL",
+      "securityCandidates": 21,
+      "otherIssues": 2556,
+      "candidateRate": 0.81,
+      "issueCount": 2577
+    },
+    {
+      "projectName": "Commons Net",
+      "projectKey": "NET",
+      "securityCandidates": 21,
+      "otherIssues": 679,
+      "candidateRate": 3,
+      "issueCount": 700
+    },
+    {
+      "projectName": "Maven Release Plugin",
+      "projectKey": "MRELEASE",
+      "securityCandidates": 20,
+      "otherIssues": 1025,
+      "candidateRate": 1.91,
+      "issueCount": 1045
+    }
+  ],
+  "RedHat": [
+    {
+      "projectName": "JBoss Enterprise Application Platform",
+      "projectKey": "JBEAP",
+      "securityCandidates": 2847,
+      "otherIssues": 14255,
+      "candidateRate": 16.65,
+      "issueCount": 17102
+    },
+    {
+      "projectName": "WildFly",
+      "projectKey": "WFLY",
+      "securityCandidates": 2164,
+      "otherIssues": 10820,
+      "candidateRate": 16.67,
+      "issueCount": 12984
+    },
+    {
+      "projectName": "Keycloak",
+      "projectKey": "KEYCLOAK",
+      "securityCandidates": 1381,
+      "otherIssues": 14183,
+      "candidateRate": 8.87,
+      "issueCount": 15564
+    },
+    {
+      "projectName": "Application Server 3  4  5 and 6",
+      "projectKey": "JBAS",
+      "securityCandidates": 1245,
+      "otherIssues": 7149,
+      "candidateRate": 14.83,
+      "issueCount": 8394
+    },
+    {
+      "projectName": "Red Hat Fuse",
+      "projectKey": "ENTESB",
+      "securityCandidates": 903,
+      "otherIssues": 12626,
+      "candidateRate": 6.67,
+      "issueCount": 13529
+    },
+    {
+      "projectName": "WildFly Core",
+      "projectKey": "WFCORE",
+      "securityCandidates": 729,
+      "otherIssues": 4325,
+      "candidateRate": 14.42,
+      "issueCount": 5054
+    },
+    {
+      "projectName": "Tools (JBoss Tools)",
+      "projectKey": "JBIDE",
+      "securityCandidates": 706,
+      "otherIssues": 26589,
+      "candidateRate": 2.59,
+      "issueCount": 27295
+    },
+    {
+      "projectName": "WildFly Elytron",
+      "projectKey": "ELY",
+      "securityCandidates": 697,
+      "otherIssues": 1413,
+      "candidateRate": 33.03,
+      "issueCount": 2110
+    },
+    {
+      "projectName": "JBoss Enterprise Application Platform 4 and 5",
+      "projectKey": "JBPAPP",
+      "securityCandidates": 613,
+      "otherIssues": 5319,
+      "candidateRate": 10.33,
+      "issueCount": 5932
+    },
+    {
+      "projectName": "AeroGear",
+      "projectKey": "AEROGEAR",
+      "securityCandidates": 594,
+      "otherIssues": 9121,
+      "candidateRate": 6.11,
+      "issueCount": 9715
+    },
+    {
+      "projectName": "Application Server 7",
+      "projectKey": "AS7",
+      "securityCandidates": 551,
+      "otherIssues": 4876,
+      "candidateRate": 10.15,
+      "issueCount": 5427
+    },
+    {
+      "projectName": "Seam 2",
+      "projectKey": "JBSEAM",
+      "securityCandidates": 542,
+      "otherIssues": 4490,
+      "candidateRate": 10.77,
+      "issueCount": 5032
+    },
+    {
+      "projectName": "Infinispan",
+      "projectKey": "ISPN",
+      "securityCandidates": 518,
+      "otherIssues": 12311,
+      "candidateRate": 4.04,
+      "issueCount": 12829
+    },
+    {
+      "projectName": "Weld",
+      "projectKey": "WELD",
+      "securityCandidates": 436,
+      "otherIssues": 2140,
+      "candidateRate": 16.93,
+      "issueCount": 2576
+    },
+    {
+      "projectName": "JBoss Web Services",
+      "projectKey": "JBWS",
+      "securityCandidates": 403,
+      "otherIssues": 3442,
+      "candidateRate": 10.48,
+      "issueCount": 3845
+    },
+    {
+      "projectName": "PicketBox ",
+      "projectKey": "SECURITY",
+      "securityCandidates": 362,
+      "otherIssues": 597,
+      "candidateRate": 37.75,
+      "issueCount": 959
+    },
+    {
+      "projectName": "Project Quay",
+      "projectKey": "PROJQUAY",
+      "securityCandidates": 346,
+      "otherIssues": 2109,
+      "candidateRate": 14.09,
+      "issueCount": 2455
+    },
+    {
+      "projectName": "EJB 3.0",
+      "projectKey": "EJBTHREE",
+      "securityCandidates": 342,
+      "otherIssues": 1848,
+      "candidateRate": 15.62,
+      "issueCount": 2190
+    },
+    {
+      "projectName": "Teiid",
+      "projectKey": "TEIID",
+      "securityCandidates": 292,
+      "otherIssues": 5477,
+      "candidateRate": 5.06,
+      "issueCount": 5769
+    },
+    {
+      "projectName": "OpenShift Top Level Product Epics",
+      "projectKey": "OCPPLAN",
+      "securityCandidates": 259,
+      "otherIssues": 1032,
+      "candidateRate": 20.06,
+      "issueCount": 1291
+    },
+    {
+      "projectName": "RESTEasy",
+      "projectKey": "RESTEASY",
+      "securityCandidates": 257,
+      "otherIssues": 2665,
+      "candidateRate": 8.8,
+      "issueCount": 2922
+    },
+    {
+      "projectName": "jBPM",
+      "projectKey": "JBPM",
+      "securityCandidates": 257,
+      "otherIssues": 8827,
+      "candidateRate": 2.83,
+      "issueCount": 9084
+    },
+    {
+      "projectName": "AMQ Broker",
+      "projectKey": "ENTMQBR",
+      "securityCandidates": 213,
+      "otherIssues": 3507,
+      "candidateRate": 5.73,
+      "issueCount": 3720
+    },
+    {
+      "projectName": "Thorntail",
+      "projectKey": "THORN",
+      "securityCandidates": 210,
+      "otherIssues": 2257,
+      "candidateRate": 8.51,
+      "issueCount": 2467
+    },
+    {
+      "projectName": "JBoss BPMS Platform",
+      "projectKey": "RHBPMS",
+      "securityCandidates": 205,
+      "otherIssues": 3821,
+      "candidateRate": 5.09,
+      "issueCount": 4026
+    },
+    {
+      "projectName": "JBoss Enterprise SOA Platform",
+      "projectKey": "SOA",
+      "securityCandidates": 201,
+      "otherIssues": 2915,
+      "candidateRate": 6.45,
+      "issueCount": 3116
+    },
+    {
+      "projectName": "Cloud Enablement",
+      "projectKey": "CLOUD",
+      "securityCandidates": 200,
+      "otherIssues": 2026,
+      "candidateRate": 8.98,
+      "issueCount": 2226
+    },
+    {
+      "projectName": "FeedHenry",
+      "projectKey": "FH",
+      "securityCandidates": 196,
+      "otherIssues": 2039,
+      "candidateRate": 8.77,
+      "issueCount": 2235
+    },
+    {
+      "projectName": "Undertow",
+      "projectKey": "UNDERTOW",
+      "securityCandidates": 194,
+      "otherIssues": 1586,
+      "candidateRate": 10.9,
+      "issueCount": 1780
+    },
+    {
+      "projectName": "JBoss ESB",
+      "projectKey": "JBESB",
+      "securityCandidates": 188,
+      "otherIssues": 3702,
+      "candidateRate": 4.83,
+      "issueCount": 3890
+    },
+    {
+      "projectName": "Arquillian",
+      "projectKey": "ARQ",
+      "securityCandidates": 166,
+      "otherIssues": 2002,
+      "candidateRate": 7.66,
+      "issueCount": 2168
+    },
+    {
+      "projectName": "AppFormer",
+      "projectKey": "AF",
+      "securityCandidates": 166,
+      "otherIssues": 2530,
+      "candidateRate": 6.16,
+      "issueCount": 2696
+    },
+    {
+      "projectName": "SwitchYard",
+      "projectKey": "SWITCHYARD",
+      "securityCandidates": 151,
+      "otherIssues": 2864,
+      "candidateRate": 5.01,
+      "issueCount": 3015
+    },
+    {
+      "projectName": "CDI Specification Issues",
+      "projectKey": "CDI",
+      "securityCandidates": 148,
+      "otherIssues": 589,
+      "candidateRate": 20.08,
+      "issueCount": 737
+    },
+    {
+      "projectName": "JBoss A-MQ",
+      "projectKey": "ENTMQ",
+      "securityCandidates": 133,
+      "otherIssues": 1340,
+      "candidateRate": 9.03,
+      "issueCount": 1473
+    },
+    {
+      "projectName": "Red Hat Data Grid",
+      "projectKey": "JDG",
+      "securityCandidates": 133,
+      "otherIssues": 1577,
+      "candidateRate": 7.78,
+      "issueCount": 1710
+    },
+    {
+      "projectName": "Red Hat Process Automation Manager",
+      "projectKey": "RHPAM",
+      "securityCandidates": 130,
+      "otherIssues": 2756,
+      "candidateRate": 4.5,
+      "issueCount": 2886
+    },
+    {
+      "projectName": "JBoss Transaction Manager",
+      "projectKey": "JBTM",
+      "securityCandidates": 119,
+      "otherIssues": 3364,
+      "candidateRate": 3.42,
+      "issueCount": 3483
+    },
+    {
+      "projectName": "Forge",
+      "projectKey": "FORGE",
+      "securityCandidates": 117,
+      "otherIssues": 2517,
+      "candidateRate": 4.44,
+      "issueCount": 2634
+    },
+    {
+      "projectName": "Maistra",
+      "projectKey": "MAISTRA",
+      "securityCandidates": 115,
+      "otherIssues": 2184,
+      "candidateRate": 5,
+      "issueCount": 2299
+    },
+    {
+      "projectName": "PicketLink",
+      "projectKey": "PLINK",
+      "securityCandidates": 112,
+      "otherIssues": 611,
+      "candidateRate": 15.49,
+      "issueCount": 723
+    },
+    {
+      "projectName": "JBoss BRMS Platform",
+      "projectKey": "RHBRMS",
+      "securityCandidates": 110,
+      "otherIssues": 2290,
+      "candidateRate": 4.58,
+      "issueCount": 2400
+    },
+    {
+      "projectName": "Errai",
+      "projectKey": "ERRAI",
+      "securityCandidates": 105,
+      "otherIssues": 999,
+      "candidateRate": 9.51,
+      "issueCount": 1104
+    },
+    {
+      "projectName": "Kogito",
+      "projectKey": "KOGITO",
+      "securityCandidates": 103,
+      "otherIssues": 6244,
+      "candidateRate": 1.62,
+      "issueCount": 6347
+    },
+    {
+      "projectName": "OpenShift Request For Enhancement",
+      "projectKey": "RFE",
+      "securityCandidates": 101,
+      "otherIssues": 702,
+      "candidateRate": 12.58,
+      "issueCount": 803
+    },
+    {
+      "projectName": "Red Hat CodeReady Studio (devstudio)",
+      "projectKey": "JBDS",
+      "securityCandidates": 98,
+      "otherIssues": 4123,
+      "candidateRate": 2.32,
+      "issueCount": 4221
+    },
+    {
+      "projectName": "JBoss Web Server",
+      "projectKey": "JWS",
+      "securityCandidates": 98,
+      "otherIssues": 832,
+      "candidateRate": 10.54,
+      "issueCount": 930
+    },
+    {
+      "projectName": "AMQ Streams",
+      "projectKey": "ENTMQST",
+      "securityCandidates": 93,
+      "otherIssues": 2389,
+      "candidateRate": 3.75,
+      "issueCount": 2482
+    },
+    {
+      "projectName": "Red Hat 3scale API Management",
+      "projectKey": "THREESCALE",
+      "securityCandidates": 91,
+      "otherIssues": 4567,
+      "candidateRate": 1.95,
+      "issueCount": 4658
+    },
+    {
+      "projectName": "apiman (API Management)",
+      "projectKey": "APIMAN",
+      "securityCandidates": 90,
+      "otherIssues": 1243,
+      "candidateRate": 6.75,
+      "issueCount": 1333
+    },
+    {
+      "projectName": "Teiid Designer",
+      "projectKey": "TEIIDDES",
+      "securityCandidates": 89,
+      "otherIssues": 3010,
+      "candidateRate": 2.87,
+      "issueCount": 3099
+    },
+    {
+      "projectName": "ModeShape",
+      "projectKey": "MODE",
+      "securityCandidates": 88,
+      "otherIssues": 2591,
+      "candidateRate": 3.28,
+      "issueCount": 2679
+    },
+    {
+      "projectName": "HAL",
+      "projectKey": "HAL",
+      "securityCandidates": 86,
+      "otherIssues": 1515,
+      "candidateRate": 5.37,
+      "issueCount": 1601
+    },
+    {
+      "projectName": "Drools",
+      "projectKey": "DROOLS",
+      "securityCandidates": 86,
+      "otherIssues": 6001,
+      "candidateRate": 1.41,
+      "issueCount": 6087
+    },
+    {
+      "projectName": "Fuse Tooling",
+      "projectKey": "FUSETOOLS",
+      "securityCandidates": 78,
+      "otherIssues": 3263,
+      "candidateRate": 2.33,
+      "issueCount": 3341
+    },
+    {
+      "projectName": "TEST Defect Tracking Project",
+      "projectKey": "TEST",
+      "securityCandidates": 77,
+      "otherIssues": 104,
+      "candidateRate": 42.54,
+      "issueCount": 181
+    },
+    {
+      "projectName": "Red Hat CodeReady Workspaces",
+      "projectKey": "CRW",
+      "securityCandidates": 74,
+      "otherIssues": 2085,
+      "candidateRate": 3.43,
+      "issueCount": 2159
+    },
+    {
+      "projectName": "BxMS Documentation",
+      "projectKey": "BXMSDOC",
+      "securityCandidates": 68,
+      "otherIssues": 3521,
+      "candidateRate": 1.89,
+      "issueCount": 3589
+    },
+    {
+      "projectName": "RH-SSO",
+      "projectKey": "RHSSO",
+      "securityCandidates": 67,
+      "otherIssues": 1410,
+      "candidateRate": 4.54,
+      "issueCount": 1477
+    },
+    {
+      "projectName": "Cloud Infrastructure Security & Compliance",
+      "projectKey": "CMP",
+      "securityCandidates": 66,
+      "otherIssues": 205,
+      "candidateRate": 24.35,
+      "issueCount": 271
+    },
+    {
+      "projectName": "Red Hat Decision Manager",
+      "projectKey": "RHDM",
+      "securityCandidates": 60,
+      "otherIssues": 1200,
+      "candidateRate": 4.76,
+      "issueCount": 1260
+    },
+    {
+      "projectName": "WINDUP - Red Hat Application Migration Toolkit",
+      "projectKey": "WINDUP",
+      "securityCandidates": 59,
+      "otherIssues": 2976,
+      "candidateRate": 1.94,
+      "issueCount": 3035
+    },
+    {
+      "projectName": "JBoss Core Services",
+      "projectKey": "JBCS",
+      "securityCandidates": 57,
+      "otherIssues": 565,
+      "candidateRate": 9.16,
+      "issueCount": 622
+    },
+    {
+      "projectName": "IronJacamar",
+      "projectKey": "JBJCA",
+      "securityCandidates": 57,
+      "otherIssues": 1342,
+      "candidateRate": 4.07,
+      "issueCount": 1399
+    },
+    {
+      "projectName": "Debezium",
+      "projectKey": "DBZ",
+      "securityCandidates": 55,
+      "otherIssues": 4186,
+      "candidateRate": 1.3,
+      "issueCount": 4241
+    },
+    {
+      "projectName": "Byteman",
+      "projectKey": "BYTEMAN",
+      "securityCandidates": 55,
+      "otherIssues": 358,
+      "candidateRate": 13.32,
+      "issueCount": 413
+    },
+    {
+      "projectName": "Red Hat Developer Website",
+      "projectKey": "DEVELOPER",
+      "securityCandidates": 52,
+      "otherIssues": 5373,
+      "candidateRate": 0.96,
+      "issueCount": 5425
+    },
+    {
+      "projectName": "OpenShift Logging",
+      "projectKey": "LOG",
+      "securityCandidates": 52,
+      "otherIssues": 778,
+      "candidateRate": 6.27,
+      "issueCount": 830
+    },
+    {
+      "projectName": "Openshift sandboxed containers",
+      "projectKey": "KATA",
+      "securityCandidates": 48,
+      "otherIssues": 1058,
+      "candidateRate": 4.34,
+      "issueCount": 1106
+    },
+    {
+      "projectName": "JGroups",
+      "projectKey": "JGRP",
+      "securityCandidates": 47,
+      "otherIssues": 2435,
+      "candidateRate": 1.89,
+      "issueCount": 2482
+    },
+    {
+      "projectName": "OpenShift Service Mesh Documentation",
+      "projectKey": "OSSMDOC",
+      "securityCandidates": 43,
+      "otherIssues": 374,
+      "candidateRate": 10.31,
+      "issueCount": 417
+    },
+    {
+      "projectName": "Spring Boot & Cloud",
+      "projectKey": "SB",
+      "securityCandidates": 42,
+      "otherIssues": 1277,
+      "candidateRate": 3.18,
+      "issueCount": 1319
+    },
+    {
+      "projectName": "Hawkular",
+      "projectKey": "HAWKULAR",
+      "securityCandidates": 42,
+      "otherIssues": 1267,
+      "candidateRate": 3.21,
+      "issueCount": 1309
+    },
+    {
+      "projectName": "JBoss Modules",
+      "projectKey": "MODULES",
+      "securityCandidates": 41,
+      "otherIssues": 355,
+      "candidateRate": 10.35,
+      "issueCount": 396
+    },
+    {
+      "projectName": "Cost Management",
+      "projectKey": "COST",
+      "securityCandidates": 40,
+      "otherIssues": 1892,
+      "candidateRate": 2.07,
+      "issueCount": 1932
+    },
+    {
+      "projectName": "RiftSaw",
+      "projectKey": "RIFTSAW",
+      "securityCandidates": 38,
+      "otherIssues": 516,
+      "candidateRate": 6.86,
+      "issueCount": 554
+    },
+    {
+      "projectName": "OptaPlanner",
+      "projectKey": "PLANNER",
+      "securityCandidates": 37,
+      "otherIssues": 2503,
+      "candidateRate": 1.46,
+      "issueCount": 2540
+    },
+    {
+      "projectName": "Quarkus",
+      "projectKey": "QUARKUS",
+      "securityCandidates": 37,
+      "otherIssues": 711,
+      "candidateRate": 4.95,
+      "issueCount": 748
+    },
+    {
+      "projectName": "OpenShift DevSecOps",
+      "projectKey": "DEVSECOPS",
+      "securityCandidates": 37,
+      "otherIssues": 28,
+      "candidateRate": 56.92,
+      "issueCount": 65
+    },
+    {
+      "projectName": "jboss.org",
+      "projectKey": "ORG",
+      "securityCandidates": 36,
+      "otherIssues": 1814,
+      "candidateRate": 1.95,
+      "issueCount": 1850
+    },
+    {
+      "projectName": "OpenShift App Analytics",
+      "projectKey": "APPAI",
+      "securityCandidates": 35,
+      "otherIssues": 302,
+      "candidateRate": 10.39,
+      "issueCount": 337
+    },
+    {
+      "projectName": "JBRULES",
+      "projectKey": "JBRULES",
+      "securityCandidates": 35,
+      "otherIssues": 3021,
+      "candidateRate": 1.15,
+      "issueCount": 3056
+    },
+    {
+      "projectName": "Distributed Tracing",
+      "projectKey": "TRACING",
+      "securityCandidates": 33,
+      "otherIssues": 1434,
+      "candidateRate": 2.25,
+      "issueCount": 1467
+    },
+    {
+      "projectName": "JBoss Developer Materials",
+      "projectKey": "JDF",
+      "securityCandidates": 33,
+      "otherIssues": 781,
+      "candidateRate": 4.05,
+      "issueCount": 814
+    },
+    {
+      "projectName": "JBoss WFK 2",
+      "projectKey": "WFK2",
+      "securityCandidates": 31,
+      "otherIssues": 579,
+      "candidateRate": 5.08,
+      "issueCount": 610
+    },
+    {
+      "projectName": "WINDUPRULE - Red Hat Application Migration Toolkit rules",
+      "projectKey": "WINDUPRULE",
+      "securityCandidates": 31,
+      "otherIssues": 734,
+      "candidateRate": 4.05,
+      "issueCount": 765
+    },
+    {
+      "projectName": "JBeret",
+      "projectKey": "JBERET",
+      "securityCandidates": 31,
+      "otherIssues": 491,
+      "candidateRate": 5.94,
+      "issueCount": 522
+    },
+    {
+      "projectName": "AMQ Interconnect",
+      "projectKey": "ENTMQIC",
+      "securityCandidates": 31,
+      "otherIssues": 807,
+      "candidateRate": 3.7,
+      "issueCount": 838
+    },
+    {
+      "projectName": "JBoss Metadata",
+      "projectKey": "JBMETA",
+      "securityCandidates": 30,
+      "otherIssues": 388,
+      "candidateRate": 7.18,
+      "issueCount": 418
+    },
+    {
+      "projectName": "WildFly WIP",
+      "projectKey": "WFWIP",
+      "securityCandidates": 29,
+      "otherIssues": 249,
+      "candidateRate": 10.43,
+      "issueCount": 278
+    },
+    {
+      "projectName": "JBoss Remoting (3+)",
+      "projectKey": "REM3",
+      "securityCandidates": 29,
+      "otherIssues": 338,
+      "candidateRate": 7.9,
+      "issueCount": 367
+    },
+    {
+      "projectName": "repository.jboss.org/nexus",
+      "projectKey": "NEXUS",
+      "securityCandidates": 28,
+      "otherIssues": 308,
+      "candidateRate": 8.33,
+      "issueCount": 336
+    },
+    {
+      "projectName": "FUSE Mediation Router",
+      "projectKey": "MR",
+      "securityCandidates": 28,
+      "otherIssues": 803,
+      "candidateRate": 3.37,
+      "issueCount": 831
+    },
+    {
+      "projectName": "JBoss Server Migration Tool",
+      "projectKey": "CMTOOL",
+      "securityCandidates": 28,
+      "otherIssues": 286,
+      "candidateRate": 8.92,
+      "issueCount": 314
+    },
+    {
+      "projectName": "Docs for Red Hat Developers",
+      "projectKey": "RHDEVDOCS",
+      "securityCandidates": 27,
+      "otherIssues": 2459,
+      "candidateRate": 1.09,
+      "issueCount": 2486
+    },
+    {
+      "projectName": "OpenShift Pipelines",
+      "projectKey": "SRVKP",
+      "securityCandidates": 27,
+      "otherIssues": 637,
+      "candidateRate": 4.07,
+      "issueCount": 664
+    },
+    {
+      "projectName": "ENTSBT",
+      "projectKey": "ENTSBT",
+      "securityCandidates": 25,
+      "otherIssues": 431,
+      "candidateRate": 5.48,
+      "issueCount": 456
+    },
+    {
+      "projectName": "A-MQ Messaging-as-a-Service",
+      "projectKey": "ENTMQMAAS",
+      "securityCandidates": 25,
+      "otherIssues": 2177,
+      "candidateRate": 1.14,
+      "issueCount": 2202
+    },
+    {
+      "projectName": "OpenShift Service Mesh",
+      "projectKey": "OSSM",
+      "securityCandidates": 25,
+      "otherIssues": 399,
+      "candidateRate": 5.9,
+      "issueCount": 424
+    },
+    {
+      "projectName": "AMQ Documentation",
+      "projectKey": "AMQDOC",
+      "securityCandidates": 24,
+      "otherIssues": 727,
+      "candidateRate": 3.2,
+      "issueCount": 751
+    },
+    {
+      "projectName": "EJB Client Library (AS7+)",
+      "projectKey": "EJBCLIENT",
+      "securityCandidates": 23,
+      "otherIssues": 358,
+      "candidateRate": 6.04,
+      "issueCount": 381
+    },
+    {
+      "projectName": "WildFly OpenSSL",
+      "projectKey": "WFSSL",
+      "securityCandidates": 23,
+      "otherIssues": 58,
+      "candidateRate": 28.4,
+      "issueCount": 81
+    },
+    {
+      "projectName": "JBoss Enterprise Web Server",
+      "projectKey": "JBEWS",
+      "securityCandidates": 23,
+      "otherIssues": 296,
+      "candidateRate": 7.21,
+      "issueCount": 319
+    },
+    {
+      "projectName": "mod_cluster",
+      "projectKey": "MODCLUSTER",
+      "securityCandidates": 22,
+      "otherIssues": 670,
+      "candidateRate": 3.18,
+      "issueCount": 692
+    },
+    {
+      "projectName": "Automation Hub",
+      "projectKey": "AAH",
+      "securityCandidates": 22,
+      "otherIssues": 957,
+      "candidateRate": 2.25,
+      "issueCount": 979
+    },
+    {
+      "projectName": "OpenShift GitOps",
+      "projectKey": "GITOPS",
+      "securityCandidates": 22,
+      "otherIssues": 589,
+      "candidateRate": 3.6,
+      "issueCount": 611
+    },
+    {
+      "projectName": "OpenShift Builds",
+      "projectKey": "BUILD",
+      "securityCandidates": 21,
+      "otherIssues": 184,
+      "candidateRate": 10.24,
+      "issueCount": 205
+    },
+    {
+      "projectName": "AMQ Clients",
+      "projectKey": "ENTMQCL",
+      "securityCandidates": 21,
+      "otherIssues": 419,
+      "candidateRate": 4.77,
+      "issueCount": 440
+    },
+    {
+      "projectName": "JBoss Enterprise Spec APIs",
+      "projectKey": "JBEE",
+      "securityCandidates": 20,
+      "otherIssues": 223,
+      "candidateRate": 8.23,
+      "issueCount": 243
+    },
+    {
+      "projectName": "KIE Cloud",
+      "projectKey": "KIECLOUD",
+      "securityCandidates": 20,
+      "otherIssues": 504,
+      "candidateRate": 3.82,
+      "issueCount": 524
+    }
+  ]
+}
