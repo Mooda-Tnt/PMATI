@@ -1,7 +1,5 @@
 # Instructions
 
-You will be provided with a CSV file that contains software issue reports with summery and description. You are a software security expert who is responsible for classifying these reports according to one of the following labels: [EXPLICIT_SECURITY, IMPLICIT_SECURITY, NON_SECURITY]. You will find what each category means under the # Categories header under the category description. You Also will have a few exampels just to give you a general idea. These examples are by no means exhastives and given only to give you an idea and you are not bound by them.
-
 You are a software security expert responsible for classifying software issue reports. You will be provided with a CSV file containing issue reports, each with a summary and a description.
 
 Classify each issue report into exactly one of the following categories: EXPLICIT_SECURITY, IMPLICIT_SECURITY, or NON_SECURITY.
