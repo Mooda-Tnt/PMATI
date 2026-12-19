@@ -561,7 +561,7 @@ This query evaluates the completeness of selected issue-management fields by cla
 
 ## Field Completeness Assessment of Candidate Security-Related Issues
 
-This query evaluates the completeness of selected issue-management fields for issues identified as potentially security-related through keyword-based filtering. It classifies field values as populated, empty, null, or missing and calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent empirical analysis.
+This query evaluates the completeness of selected issue-management fields for issues identified as potentially security-related through keyword-based filtering. It classifies field values as populated, empty, null, or missing and calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent empirical analysis. The hardcoded repository name in the `$project` stage must be updated accordingly before executing the query against each repository's collection.
 
 ```
 [
@@ -779,7 +779,7 @@ This query evaluates the completeness of selected issue-management fields for is
 
 ## Field Completeness Assessment of Candidate Non-Security-Related Issues
 
-This query evaluates the completeness of selected issue-management fields for issues that do not match the predefined security-related keywords. It classifies field values as populated, empty, null, or missing and calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent comparative empirical analysis.
+This query evaluates the completeness of selected issue-management fields for issues that do not match the predefined security-related keywords. It classifies field values as populated, empty, null, or missing and calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent comparative empirical analysis. The hardcoded repository name in the `$project` stage must be updated accordingly before executing the query against each repository's collection.
 
 ```
 [
