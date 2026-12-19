@@ -75,4 +75,4 @@ The script extracts the issues belonging to the selected projects from the origi
 
 ## Disclaimer
 
-This dataset is an independently prepared subset of the original dataset. Its publication does not imply endorsement, sponsorship, or affiliation with the original authors.
+This dataset is an independently prepared subset of the original dataset. This work does not imply endorsement, sponsorship, or affiliation with the original authors.
