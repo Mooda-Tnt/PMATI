@@ -31,6 +31,45 @@ All issues belonging to the selected projects were retained, including those tha
 | Spring | 25 | 58,990 |
 | **Total** | **349** | **1,545,790** |
 
+## Installation
+
+### Prerequisites
+
+Before proceeding with the installation, ensure that the following software is installed:
+
+- MongoDB Community Server.
+- MongoDB Database Tools.
+- Python 3.
+- PyMongo.
+
+### Installation Steps
+
+1. Download and restore the original **Public Jira Dataset (Version 7)** from its [official Zenodo page](https://doi.org/10.5281/zenodo.15719919).
+
+2. Follow the installation instructions and execute the provided installation scripts.
+
+2. Ensure that the MongoDB server is running and that the original database is accessible.
+
+3. Clone this repository:
+
+4. Navigate to the `Dataset_Extraction` directory:
+
+5. Ensure that `selected_projects.json` is located in the same directory as the [create_database.py](Dataset_Extraction/create_database.py) script.
+
+   ```text
+   Dataset_Extraction/
+   ├── create_database.py
+   └── selected_projects.json
+   ```
+
+6. Run the database creation script:
+
+   ```bash
+   python create_database.py
+   ```
+
+The script extracts the issues belonging to the selected projects from the original database and creates the filtered research database.
+
 ## License
 
 
