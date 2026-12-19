@@ -53,11 +53,11 @@ Before proceeding with the installation, ensure that the following software is i
 
 2. Ensure that the MongoDB server is running and that the original database is accessible.
 
-3. Clone this repository:
+3. Clone this repository.
 
-4. Navigate to the `Dataset_Extraction` directory:
+4. Navigate to the `Dataset_Extraction` directory.
 
-5. Ensure that `selected_projects.json` is located in the same directory as the [create_database.py](Dataset_Extraction/create_database.py) script.
+5. Ensure that `selected_projects.json` is located in the same directory as the `create_database.py` script.
 
    ```text
    Dataset_Extraction/
