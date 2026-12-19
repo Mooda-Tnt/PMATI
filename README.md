@@ -20,7 +20,7 @@ The original dataset remains subject to its original license.
 
 ## Modifications
 
-The original dataset was filtered at the repository and project levels. Potential security issues were identified through keyword-based queries applied to the original database. The keywords, queries, and filtering criteria used throughout the selection process are documented in Queries.md.
+The original dataset was filtered at the repository and project levels. Potential security issues were identified through keyword-based queries applied to the original database. The keywords, queries, and filtering criteria used throughout the selection process are documented in `Queries.md`.
 
 Only projects containing at least 20 security candidate issues within the four selected repositories were retained. These candidates represent potentially security-related issues identified through keyword matching rather than confirmed security issues.
 
