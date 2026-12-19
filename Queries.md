@@ -373,7 +373,7 @@ printjson(results);
 
 ## Field Completeness Assessment Across Candidate Repositories
 
-This query evaluates the completeness of selected issue-management fields by classifying their values as populated, empty, null, or missing. It calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent empirical analysis.
+This query evaluates the completeness of selected issue-management fields by classifying their values as populated, empty, null, or missing. It calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent empirical analysis. The hardcoded repository name in the `$project` stage must be updated accordingly before executing the query against each repository's collection.
 ```
 [
   {
