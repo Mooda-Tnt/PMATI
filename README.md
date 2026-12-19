@@ -4,7 +4,7 @@
 
 This dataset is a filtered subset of *The Public Jira Dataset*, Version 7, released on June 23, 2025.
 
-It is made publicly available to support research reproducibility.
+The scripts and configuration files necessary to reproduce this dataset are made publicly available to support research reproducibility. Neither the original dataset nor its filtered subset is directly distributed through this repository.
 
 ## Original Dataset and Attribution
 
@@ -14,6 +14,9 @@ Full credit for the collection and publication of the original dataset goes to i
 - **Authors:** Lloyd Montgomery, Clara Lüders, and Walid Maalej
 - **Version:** June 23, 2025 | Version v7
 - **DOI:** https://doi.org/10.5281/zenodo.15719919
+- **Original dataset license:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The original dataset remains subject to its original license.
 
 ## Modifications
 
@@ -69,10 +72,6 @@ Before proceeding with the installation, ensure that the following software is i
    ```
 
 The script extracts the issues belonging to the selected projects from the original database and creates the filtered research database.
-
-## License
-
-
 
 ## Disclaimer
 
