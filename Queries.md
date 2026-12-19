@@ -1,6 +1,6 @@
 ## Keyword-Based Retrieval of Potential Security-Related Issues
 
-Retrieves potentially security-related issues from a selected project through case-insensitive keyword matching across issue summaries, descriptions, and labels. Returns the issue key, summary, description, and labels for further analysis. The project name (`Hyperledger`) and execution timeout (`maxTimeMS`) should be adjusted as needed.
+Retrieves potentially security-related issues from a selected project through case-insensitive keyword matching across issue summaries, descriptions, and labels. Returns the issue key, summary, description, and labels for further analysis.
 
 ```
 [
@@ -48,7 +48,7 @@ Retrieves potentially security-related issues from a selected project through ca
 
 ## Project-Level Distribution of Potential Security-Related Issues
 
-Identifies potentially security-related issues through case-insensitive keyword matching across issue summaries, descriptions, and labels. Groups the results by project and reports the total issue count, number of security candidates, number of other issues, and percentage of security candidates, sorted by security candidates count in descending order. The project collection name (`Hyperledger`) and execution timeout (`maxTimeMS`) should be adjusted as needed.
+Identifies potentially security-related issues through case-insensitive keyword matching across issue summaries, descriptions, and labels. Groups the results by project and reports the total issue count, number of security candidates, number of other issues, and percentage of security candidates, sorted by security candidates count in descending order.
 
 ```
 [
