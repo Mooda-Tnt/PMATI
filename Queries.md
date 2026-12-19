@@ -3,7 +3,6 @@
 Retrieves potentially security-related issues from a selected project through case-insensitive keyword matching across issue summaries, descriptions, and labels. Returns the issue key, summary, description, and labels for further analysis. The project name (`Hyperledger`) and execution timeout (`maxTimeMS`) should be adjusted as needed.
 
 ```
-db.getCollection('Hyperledger').aggregate(
 [
   {
     $match:
@@ -44,9 +43,7 @@ db.getCollection('Hyperledger').aggregate(
       labels: '$fields.labels'
     }
   }
-],
-{ maxTimeMS: 60000, allowDiskUse: true }
-);
+]
 ```
 
 ## Project-Level Distribution of Potential Security-Related Issues
@@ -54,7 +51,6 @@ db.getCollection('Hyperledger').aggregate(
 Identifies potentially security-related issues through case-insensitive keyword matching across issue summaries, descriptions, and labels. Groups the results by project and reports the total issue count, number of security candidates, number of other issues, and percentage of security candidates, sorted by security candidates count in descending order. The project collection name (`Hyperledger`) and execution timeout (`maxTimeMS`) should be adjusted as needed.
 
 ```
-db.getCollection('Hyperledger').aggregate(
 [
   {
     $addFields:
@@ -199,9 +195,7 @@ db.getCollection('Hyperledger').aggregate(
     }
   },
   { $sort: { securityCandidates: -1 } }
-],
-{ maxTimeMS: 60000, allowDiskUse: true }
-);
+]
 ```
 
 ## Repository-Level Distribution of Potential Security-Related Issues
