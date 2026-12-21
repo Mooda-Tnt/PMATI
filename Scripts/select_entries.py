@@ -2,6 +2,8 @@ import csv
 import random
 import os
 import sys
+import json
+import re
 
 # Increase the maximum allowed CSV field size.
 csv.field_size_limit(10_000_000)
