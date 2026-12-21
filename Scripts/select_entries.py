@@ -11,6 +11,7 @@ csv.field_size_limit(10_000_000)
 OUTPUT_FILE = "final_entries.csv"
 SAMPLE_SIZE = 6
 RANDOM_SEED = 42
+INPUT_FILE_COUNT = 8
 
 # Set a fixed seed.
 random.seed(RANDOM_SEED)
@@ -78,56 +79,71 @@ def normalize_labels(header, entries):
     return new_header, normalized_entries
 
 # Check command-line arguments.
-if len(sys.argv) != 3:
-    sys.exit("Usage: python select_entries.py file1.csv file2.csv")
+if len(sys.argv) != INPUT_FILE_COUNT + 1:
+    sys.exit("Usage: python select_entries.py file1.csv file2.csv "
+             "file3.csv file4.csv file5.csv file6.csv "
+             "file7.csv file8.csv")
 
-# Read the two input CSV files.
-header1, entries1 = read_csv(sys.argv[1])
-header2, entries2 = read_csv(sys.argv[2])
+# Prevent accidental overwriting of an existing output file.
+if os.path.exists(OUTPUT_FILE):
+    sys.exit(f"Error: {OUTPUT_FILE} already exists. Rename or move it first.")
 
-# Report the number of records read from each input file.
-print(f"{len(entries1):,} records have been read from {sys.argv[1]}")
-print(f"{len(entries2):,} records have been read from {sys.argv[2]}")
+# Initialize the final sample and reference header.
+final_entries = []
+reference_header = None
 
-# Normalize label columns.
-header1, entries1 = normalize_labels(header1, entries1)
-header2, entries2 = normalize_labels(header2, entries2)
+print("Random seed:", RANDOM_SEED)
+print()
 
-# Validate column headers.
-if header1 != header2:
-    sys.exit("Error: CSV files have different column headers.")
+# Process all eight input CSV files.
+for filename in sys.argv[1:]:
 
-# Validate the number of available entries.
-if len(entries1) < SAMPLE_SIZE or len(entries2) < SAMPLE_SIZE:
-    sys.exit("Error: Each CSV must contain at least 6 entries.")
+    # Read the entire CSV file into memory.
+    header, entries = read_csv(filename)
 
-# Randomly select 6 entries from each file.
-selected1 = random.sample(entries1, SAMPLE_SIZE)
-selected2 = random.sample(entries2, SAMPLE_SIZE)
+    # Report the number of records read.
+    print(f"{len(entries):,} records have been read from {filename}")
 
-# Combine the selected entries.
-final_entries = selected1 + selected2
+    # Normalize label columns.
+    header, entries = normalize_labels(header, entries)
 
-# Preserve existing entries if the output file already exists.
-if os.path.exists(OUTPUT_FILE) and os.path.getsize(OUTPUT_FILE) > 0:
-    existing_header, existing_entries = read_csv(OUTPUT_FILE)
+    # Establish or validate the reference header.
+    if reference_header is None:
+        reference_header = header
+    elif header != reference_header:
+        sys.exit(f"Error: Different column headers in {filename}.")
 
-    if existing_header != header1:
-        sys.exit("Error: Output file has different column headers.")
+    # Validate the number of available entries.
+    if len(entries) < SAMPLE_SIZE:
+        sys.exit(f"Error: {filename} must contain at least 6 entries.")
 
-    final_entries.extend(existing_entries)
+    # Randomly select six entries without replacement.
+    selected = random.sample(entries, SAMPLE_SIZE)
 
-# Randomly shuffle all entries.
+    # Add the selected entries to the final sample.
+    final_entries.extend(selected)
+
+    print(f"{len(selected)} records have been selected from {filename}")
+    print()
+
+# Validate the final sample size.
+expected_size = INPUT_FILE_COUNT * SAMPLE_SIZE
+
+if len(final_entries) != expected_size:
+    sys.exit(f"Error: Expected {expected_size} final records, "
+             f"found {len(final_entries)}.")
+
+# Randomly shuffle all 48 entries once.
 random.shuffle(final_entries)
 
 # Save all entries to the output CSV.
-with open(OUTPUT_FILE, "w", encoding="utf-8", newline="") as file:
+with open(OUTPUT_FILE, "x", encoding="utf-8", newline="") as file:
     writer = csv.writer(file)
-    writer.writerow(header1)
+    writer.writerow(reference_header)
     writer.writerows(final_entries)
 
 print("Random seed:", RANDOM_SEED)
-print("Selected entries from file 1:", len(selected1))
-print("Selected entries from file 2:", len(selected2))
+print("Total input files:", INPUT_FILE_COUNT)
+print("Selected entries per file:", SAMPLE_SIZE)
 print("Total entries in output file:", len(final_entries))
 print("Output file:", OUTPUT_FILE)
