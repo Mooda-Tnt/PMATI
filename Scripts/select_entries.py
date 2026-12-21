@@ -26,6 +26,10 @@ if len(sys.argv) != 3:
 header1, entries1 = read_csv(sys.argv[1])
 header2, entries2 = read_csv(sys.argv[2])
 
+# Report the number of records read from each input file.
+print(f"{len(entries1):,} records have been read from {sys.argv[1]}")
+print(f"{len(entries2):,} records have been read from {sys.argv[2]}")
+
 # Validate column headers.
 if header1 != header2:
     sys.exit("Error: CSV files have different column headers.")
