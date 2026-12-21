@@ -58,6 +58,59 @@ Retrieves potentially security-related issues from a selected project through ca
 ## Keyword-Based Retrieval of Potential Non-Security-Related Issues
 Retrieves potentially non-security-related issues from a selected project by excluding issues that match security-related keywords through case-insensitive matching across issue summaries, descriptions, and labels. Returns the repository name, project name, issue ID, labels, summary, and description for further analysis.
 
+```
+[
+  {
+    $match:
+    {
+      $nor:
+      [
+        {
+          'fields.summary':
+          {
+            $regex: 'security|vulnerab|CVE-|CWE-|exploit|\\bXSS\\b|\\bCSRF\\b|injection|attack|zero-day|\\bRCE\\b',
+            $options: 'i'
+          }
+        },
+        {
+          'fields.description':
+          {
+            $regex: 'security|vulnerab|CVE-|CWE-|exploit|\\bXSS\\b|\\bCSRF\\b|injection|attack|zero-day|\\bRCE\\b',
+            $options: 'i'
+          }
+        },
+        {
+          'fields.labels':
+          {
+            $regex: 'security|vulnerab|CVE-|CWE-|exploit|\\bXSS\\b|\\bCSRF\\b|injection|attack|zero-day|\\bRCE\\b',
+            $options: 'i'
+          }
+        }
+      ]
+    }
+  },
+  {
+    $project:
+    {
+      _id: 0,
+      repo_name:
+      {
+        $arrayElemAt:
+        [
+          { $split: ["$self", "/"] },
+          2
+        ]
+      },
+      project_name: '$fields.project.name',
+      issue_id: '$id',
+      label: '$fields.labels',
+      summary: '$fields.summary',
+      description: '$fields.description'
+    }
+  }
+]
+```
+
 ## Project-Level Distribution of Potential Security-Related Issues
 
 Identifies potentially security-related issues through case-insensitive keyword matching across issue summaries, descriptions, and labels. Groups the results by project and reports the total issue count, number of security candidates, number of other issues, and percentage of security candidates, sorted by security candidates count in descending order.
