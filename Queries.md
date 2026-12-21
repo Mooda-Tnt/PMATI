@@ -37,10 +37,12 @@ Retrieves potentially security-related issues from a selected project through ca
     $project:
     {
       _id: 0,
-      issueKey: '$key',
+      repo_name: '$repo',
+      project_name: '$fields.project.name',
+      issue_id: '$id',
+      label: '$fields.labels',
       summary: '$fields.summary',
-      description: '$fields.description',
-      labels: '$fields.labels'
+      description: '$fields.description'
     }
   }
 ]
