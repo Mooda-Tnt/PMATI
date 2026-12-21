@@ -12,7 +12,7 @@ The definition of each category is provided under the Categories section. Each c
 
 **Category type:** EXPLICIT_SECURITY
 
-**Category description:** The issue is explicitly framed as a security problem or security-related task. It may contain a security-related label, reference a specific CVE identifier, or explicitly mention a security vulnerability by name. The security-related nature of the issue is directly stated rather than inferred from its technical details or potential consequences.
+**Category description:** The issue is explicitly framed as a security problem or security-related task. It may contain a security-related label, reference a specific CVE identifier, or explicitly mention a security vulnerability by name. The security-related nature of the issue is directly stated rather than inferred from its technical details or potential consequences. Dependency updates performed to address a CVE must also be classified as EXPLICIT_SECURITY.
 
 **Category examples:**
 - [security vulnerability] Cross-Site Scripting (XSS) vulnerability.
@@ -24,7 +24,7 @@ The definition of each category is provided under the Categories section. Each c
 
 **Category type:** IMPLICIT_SECURITY
 
-**Category description:** The issue is security-relevant but not explicitly framed as such. It may involve missing input validation, improper permission or token handling, or unsafe defaults. The security-related nature of the issue is inferred from its technical details or potential consequences rather than directly stated.
+**Category description:** The issue is security-relevant but not explicitly framed as such. It may involve missing input validation, improper permission or token handling, or unsafe defaults. The security-related nature of the issue is inferred from its technical details or potential consequences rather than directly stated. Security hardening tasks must also be classified as IMPLICIT_SECURITY.
 
 **Category examples:**
 - Custom agents defined in opencode.json with explicit deny permissions have those permissions completely ignored when the agent is invoked via the OpenCode SDK. The agent can freely use denied tools.
@@ -36,7 +36,7 @@ The definition of each category is provided under the Categories section. Each c
 
 **Category type:** NON_SECURITY
 
-**Category description:** The issue has no identifiable security relevance. It may concern ordinary software functionality, performance, usability, documentation, maintenance, or feature enhancements. No security implications are explicitly stated or can be reasonably inferred from its technical details or potential consequences.
+**Category description:** The issue has no identifiable security relevance. It may concern ordinary software functionality, performance, usability, documentation, maintenance, or feature enhancements. No security implications are explicitly stated or can be reasonably inferred from its technical details or potential consequences. Ordinary software crashes that occur without attacker-controlled input must also be classified as NON_SECURITY.
 
 **Category examples:**
 - Limit Tab Row Count in VS Code.
