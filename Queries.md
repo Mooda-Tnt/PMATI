@@ -41,20 +41,8 @@ Retrieves potentially security-related issues from a selected project through ca
       {
         $arrayElemAt:
         [
-          {
-            $split:
-            [
-              {
-                $arrayElemAt:
-                [
-                  { $split: ["$self", "/"] },
-                  2
-                ]
-              },
-              "."
-            ]
-          },
-          0
+          { $split: ["$self", "/"] },
+          2
         ]
       },
       project_name: '$fields.project.name',
