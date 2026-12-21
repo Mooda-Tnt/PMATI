@@ -44,3 +44,17 @@ The definition of each category is provided under the Categories section. Each c
 - Grafana 11.5.3: Slow dashboard loading.
 
 # Output
+
+Return the classification results as a valid JSON array, with one JSON object per issue report. Each object must contain the following fields:
+
+repo_name: The repository name as provided in the input.
+
+project_name: The project name as provided in the input.
+
+issue_id: The issue id as provided in the input.
+
+label: The assigned classification, which must be exactly one of EXPLICIT_SECURITY, IMPLICIT_SECURITY, or NON_SECURITY.
+
+justification: A single-sentence justification explaining why the issue was assigned to the selected category.
+
+Return only valid JSON without any additional text or commentary.
