@@ -1,6 +1,6 @@
 ## Keyword-Based Retrieval of Potential Security-Related Issues
 
-Retrieves potentially security-related issues from a selected project through case-insensitive keyword matching across issue summaries, descriptions, and labels. Returns the issue key, summary, description, and labels for further analysis.
+Retrieves potentially security-related issues from a selected project through case-insensitive keyword matching across issue summaries, descriptions, and labels. Returns the repository name, project name, issue ID, labels, summary, and description for further analysis.
 
 ```
 [
@@ -54,6 +54,9 @@ Retrieves potentially security-related issues from a selected project through ca
   }
 ]
 ```
+
+## Keyword-Based Retrieval of Potential Non-Security-Related Issues
+Retrieves potentially non-security-related issues from a selected project by excluding issues that match security-related keywords through case-insensitive matching across issue summaries, descriptions, and labels. Returns the repository name, project name, issue ID, labels, summary, and description for further analysis.
 
 ## Project-Level Distribution of Potential Security-Related Issues
 
