@@ -6,6 +6,8 @@ Classify each issue report into exactly one of the following categories: EXPLICI
 
 The definition of each category is provided under the Categories section. Each category also includes a few illustrative examples. These examples are by no means exhaustive and are intended only to provide a general understanding of each category. Your classification should not be limited to these examples.
 
+Apply general software security knowledge to interpret the provided information. However, do not retrieve, assume, or introduce issue-specific facts that are not present in the input.
+
 # Categories
 
 ## Category 1
