@@ -3,6 +3,9 @@ import random
 import os
 import sys
 
+# Increase the maximum allowed CSV field size.
+csv.field_size_limit(10_000_000)
+
 OUTPUT_FILE = "final_entries.csv"
 SAMPLE_SIZE = 6
 RANDOM_SEED = 42
