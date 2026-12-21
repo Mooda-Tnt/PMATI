@@ -15,11 +15,65 @@ random.seed(RANDOM_SEED)
 
 def read_csv(filename):
     with open(filename, "r", encoding="utf-8-sig", newline="") as file:
-        reader = csv.reader(file)
+        reader = csv.reader(file, strict=True)
         header = next(reader)
-        entries = list(reader)
+        entries = []
+
+        for record_number, row in enumerate(reader, start=1):
+            if len(row) != len(header):
+                sys.exit(
+                    f"Error: Invalid record {record_number} in {filename}. "
+                    f"Expected {len(header)} fields, found {len(row)}."
+                )
+
+            entries.append(row)
 
     return header, entries
+
+def normalize_labels(header, entries):
+    # Identify indexed label columns.
+    label_columns = []
+
+    for index, name in enumerate(header):
+        match = re.fullmatch(r"label\[(\d+)\]", name)
+
+        if match:
+            label_columns.append((int(match.group(1)), index))
+
+    # Leave already normalized files unchanged.
+    if not label_columns:
+        return header, entries
+
+    # Preserve the original label order.
+    label_columns.sort()
+
+    # Identify non-label columns.
+    label_indices = {index for _, index in label_columns}
+
+    other_indices = [
+        index for index in range(len(header))
+        if index not in label_indices
+    ]
+
+    new_header = [header[index] for index in other_indices] + ["label"]
+
+    normalized_entries = []
+
+    for row in entries:
+        # Preserve all label positions, including empty values.
+        labels = [""] * (label_columns[-1][0] + 1)
+
+        for label_position, column_index in label_columns:
+            labels[label_position] = row[column_index]
+
+        new_row = [row[index] for index in other_indices]
+
+        # Serialize labels without truncating or modifying their values.
+        new_row.append(json.dumps(labels, ensure_ascii=False))
+
+        normalized_entries.append(new_row)
+
+    return new_header, normalized_entries
 
 # Check command-line arguments.
 if len(sys.argv) != 3:
@@ -32,6 +86,10 @@ header2, entries2 = read_csv(sys.argv[2])
 # Report the number of records read from each input file.
 print(f"{len(entries1):,} records have been read from {sys.argv[1]}")
 print(f"{len(entries2):,} records have been read from {sys.argv[2]}")
+
+# Normalize label columns.
+header1, entries1 = normalize_labels(header1, entries1)
+header2, entries2 = normalize_labels(header2, entries2)
 
 # Validate column headers.
 if header1 != header2:
