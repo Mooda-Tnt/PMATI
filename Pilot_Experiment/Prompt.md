@@ -1,6 +1,6 @@
 # Instructions
 
-You are a software security expert responsible for classifying software issue reports. You will be provided with a CSV file containing issue reports, each with a summary and a description.
+You are a software security expert responsible for classifying software issue reports. You will be provided with a CSV file containing issue reports, each with a label, a summary, and a description.
 
 Classify each issue report into exactly one of the following categories: EXPLICIT_SECURITY, IMPLICIT_SECURITY, or NON_SECURITY.
 
@@ -42,6 +42,21 @@ The definition of each category is provided under the Categories section. Each c
 - Limit Tab Row Count in VS Code.
 - Fix formatting errors in docstrings.
 - Grafana 11.5.3: Slow dashboard loading.
+
+# Input
+
+The input CSV file you are provided with contains the following columns:
+
+- **repo_name:** The name of the repository to which the issue belongs.
+- **project_name:** The name of the project to which the issue belongs.
+- **issue_id:** The unique identifier of the issue report within its repository.
+- **summary:** A brief summary of the reported issue.
+- **description:** A detailed description of the reported issue.
+- **label:** The existing label associated with the issue report, if available.
+
+Use the summary, description, and existing label fields as the basis for classification. The repo_name, project_name, and issue_id fields serve as identifiers and must be preserved exactly as provided in the input.
+
+Classify each issue report independently. Do not skip, merge, or duplicate any issue reports. Do not fabricate missing information or rely on information outside the provided input.
 
 # Output
 
