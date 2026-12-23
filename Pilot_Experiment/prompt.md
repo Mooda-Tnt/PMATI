@@ -63,11 +63,9 @@ An issue is considered security-related when it concerns the protection of softw
 
 Apply the classification categories in the following order:
 
-**1. EXPLICIT_SECURITY:** Determine whether the issue's security relevance is explicitly stated.
-
-**2. IMPLICIT_SECURITY:** If no explicit security relevance is established, determine whether security relevance can be reasonably inferred from the available technical information.
-
-**3. NON_SECURITY:** If neither explicit nor implicit security relevance can be established, classify the issue as NON_SECURITY.
+1. **EXPLICIT_SECURITY:** Determine whether the issue's security relevance is explicitly stated.
+2. **IMPLICIT_SECURITY:** If no explicit security relevance is established, determine whether security relevance can be reasonably inferred from the available technical information.
+3. **NON_SECURITY:** If neither explicit nor implicit security relevance can be established, classify the issue as NON_SECURITY.
 
 # Input
 
