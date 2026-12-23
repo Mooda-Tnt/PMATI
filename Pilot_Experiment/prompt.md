@@ -6,6 +6,8 @@ You are a software security expert responsible for classifying software issue re
 
 You will be provided with a CSV file containing issue reports with the following fields: repo_name, project_name, issue_id, summary, description, and label. The definition of each field is provided in the Input section.
 
+Refer to the Definition section to determine what constitutes a security-related issue and apply this definition consistently throughout the classification process.
+
 Classify each issue report into exactly one of the following categories: EXPLICIT_SECURITY, IMPLICIT_SECURITY, or NON_SECURITY.
 
 The definition of each category is provided in the Categories section. Each category also includes a few illustrative examples. These examples are by no means exhaustive and are intended only to provide a general understanding of each category. Your classification should not be limited to these examples.
@@ -13,6 +15,10 @@ The definition of each category is provided in the Categories section. Each cate
 Apply software security domain knowledge to interpret the provided information. Do not retrieve, assume, or introduce issue-specific facts that are not present in the input. Classify each issue report independently without skipping, merging, or duplicating any reports.
 
 Provide the classification results as specified in the Output section.
+
+# Definition
+
+An issue is considered security-related when it concerns the protection of software, systems, resources, or data against unauthorized access, disclosure, modification, destruction, misuse, or disruption, or when it concerns the implementation, maintenance, or improvement of security controls.
 
 # Categories
 
