@@ -79,6 +79,7 @@ The provided CSV file contains the following columns:
 - **label:** The existing label(s) associated with the issue report, if available.
 
 Use only the summary, description, and existing label fields as the basis for classification. The repo_name, project_name, and issue_id fields serve as identifiers and must be preserved exactly as provided in the input.
+
 Consider existing labels as classification evidence rather than unquestionable ground truth. When an existing label clearly contradicts the summary and description, prioritize the substantive content of the issue report.
 
 # Output
