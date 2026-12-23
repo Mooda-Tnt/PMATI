@@ -47,7 +47,6 @@ The presence of security-related terminology alone is insufficient to establish 
 **Category description:** The issue is security-relevant but not explicitly framed as such, with its security relevance reasonably inferred from its technical details or potential consequences. It may involve missing input validation, improper permission or token handling, or unsafe defaults. Security hardening tasks must also be classified as IMPLICIT_SECURITY when their security-related purpose can only be reasonably inferred.
 
 **Category examples:**
-- User-supplied filenames are used to construct filesystem paths without validating or restricting their destination.
 - ~/.railway/config.json stores live credentials (user.accessToken, user.refreshToken, user.token), but the CLI writes it with mode 0644 (world-readable). Every rewrite — login, project link, MCP server activity — resets the file to 0644 even if the user has previously tightened it to 0600, because the file is replaced wholesale (new inode each time).
 - ~/.config/last30days/.env can hold secrets — XAI_API_KEY, SCRAPECREATORS_API_KEY, and live X session cookies (AUTH_TOKEN/CT0). It is created with the process default umask (typically 0644, world-readable) and never restricted to owner-only.
 - When using secrets in compose, the secret file /var/secrets/secret_file (in the container) is not accessible unless the source file (in the host) is world readable. This stands true even if the user in the container has the same UID or GID with the user:group assigned to the secret_file (which is nobody:nogroup).
