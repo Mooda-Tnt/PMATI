@@ -10,7 +10,7 @@ Classify each issue report into exactly one of the following categories: EXPLICI
 
 The definition of each category is provided in the Categories section. Each category also includes a few illustrative examples. These examples are by no means exhaustive and are intended only to provide a general understanding of each category. Your classification should not be limited to these examples.
 
-Apply software security domain knowledge to interpret the provided information. However, do not retrieve, assume, or introduce issue-specific facts that are not present in the input.
+Apply software security domain knowledge to interpret the provided information. Do not retrieve, assume, or introduce issue-specific facts that are not present in the input. Classify each issue report independently without skipping, merging, or duplicating any reports.
 
 Provide the classification results as specified in the Output section.
 
@@ -53,18 +53,16 @@ Provide the classification results as specified in the Output section.
 
 # Input
 
-The input CSV file you are provided with contains the following columns:
+The provided CSV file contains the following columns:
 
 - **repo_name:** The name of the repository to which the issue belongs.
 - **project_name:** The name of the project to which the issue belongs.
 - **issue_id:** The unique identifier of the issue report within its repository.
 - **summary:** A brief summary of the reported issue.
 - **description:** A detailed description of the reported issue.
-- **label:** The existing label associated with the issue report, if available.
+- **label:** The existing label(s) associated with the issue report, if available.
 
-Rememeber that you will only be using the summary, description, and existing label fields as the basis for classification. The repo_name, project_name, and issue_id fields serve as identifiers and must be preserved exactly as provided in the input.
-
-Classify each issue report independently. Do not skip, merge, or duplicate any issue reports. Do not fabricate missing information or rely on information outside the provided input.
+Use only the summary, description, and existing label fields as the basis for classification. The repo_name, project_name, and issue_id fields serve as identifiers and must be preserved exactly as provided in the input.
 
 # Output
 
