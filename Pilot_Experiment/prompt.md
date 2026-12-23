@@ -79,6 +79,7 @@ The provided CSV file contains the following columns:
 - **label:** The existing label(s) associated with the issue report, if available.
 
 Use only the summary, description, and existing label fields as the basis for classification. The repo_name, project_name, and issue_id fields serve as identifiers and must be preserved exactly as provided in the input.
+Consider existing labels as classification evidence rather than unquestionable ground truth. When an existing label clearly contradicts the summary and description, prioritize the substantive content of the issue report.
 
 # Output
 
@@ -104,7 +105,7 @@ Here is an example for your reference:
     "repo_name": "EXAMPLE_REPO",
     "project_name": "EXAMPLE_PROJECT",
     "issue_id": "EXAMPLE_ID",
-    "label": "IMPLICIT_SECURITY",
+    "classification": "IMPLICIT_SECURITY",
     "justification": "The issue describes authentication tokens remaining valid after logout, which could permit unauthorized access."
   }
 ]
