@@ -12,6 +12,8 @@ Classify each issue report into exactly one of the following categories: EXPLICI
 
 The definition of each category is provided in the Categories section. Each category also includes a few illustrative examples. These examples are by no means exhaustive and are intended only to provide a general understanding of each category. Your classification should not be limited to these examples.
 
+Follow the classification procedure specified in the Classification Procedure section.
+
 Apply software security domain knowledge to interpret the provided information. Do not retrieve, assume, or introduce issue-specific facts that are not present in the input. Classify each issue report independently without skipping, merging, or duplicating any reports.
 
 Provide the classification results as specified in the Output section.
@@ -56,6 +58,14 @@ An issue is considered security-related when it concerns the protection of softw
 - Limit Tab Row Count in VS Code.
 - Fix formatting errors in docstrings.
 - Grafana 11.5.3: Slow dashboard loading.
+
+# Classification Procedure
+
+Apply the classification categories in the following order:
+
+**1. EXPLICIT_SECURITY:** Determine whether the issue's security relevance is explicitly stated.
+**2. IMPLICIT_SECURITY:** If no explicit security relevance is established, determine whether security relevance can be reasonably inferred from the available technical information.
+**3. NON_SECURITY:** If neither explicit nor implicit security relevance can be established, classify the issue as NON_SECURITY.
 
 # Input
 
