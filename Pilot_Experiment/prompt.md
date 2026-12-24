@@ -30,7 +30,7 @@ The presence of security-related terminology alone is insufficient to establish 
 
 **Category type:** EXPLICIT_SECURITY
 
-**Category description:** The issue is explicitly framed as a security problem or security-related task, with its security relevance directly stated rather than inferred. It may contain a security-related label, reference a specific CVE identifier, explicitly mention a security vulnerability by name, or directly describe a security consequence, even if the terms "security" or "vulnerability" are not explicitly used. Dependency updates performed to address a CVE and security hardening tasks whose security-related purpose is explicitly stated must also be classified as EXPLICIT_SECURITY.
+**Category description:** The issue report explicitly identifies a security problem, task, or consequence, even without using the words “security” or “vulnerability.” Indicators include a security-related label, a specific CVE identifier, or a vulnerability identified by name. Include dependency updates that address a CVE and hardening tasks with an explicitly stated security purpose.
 
 **Category examples:**
 - [security vulnerability] Cross-Site Scripting (XSS) vulnerability.
@@ -44,7 +44,7 @@ The presence of security-related terminology alone is insufficient to establish 
 
 **Category type:** IMPLICIT_SECURITY
 
-**Category description:** The issue is security-relevant but not explicitly framed as such, with its security relevance reasonably inferred from its technical details or potential consequences. It may involve missing input validation, improper permission or token handling, or unsafe defaults. Security hardening tasks must also be classified as IMPLICIT_SECURITY when their security-related purpose can only be reasonably inferred.
+**Category description:** The issue report does not explicitly state its security relevance, but that relevance can reasonably be inferred from its technical details or potential consequences. Possible indicators include missing input validation, improper handling of permissions or tokens, and unsafe defaults. Include hardening tasks whose security purpose can only be reasonably inferred.
 
 **Category examples:**
 - ~/.railway/config.json stores live credentials (user.accessToken, user.refreshToken, user.token), but the CLI writes it with mode 0644 (world-readable). Every rewrite — login, project link, MCP server activity — resets the file to 0644 even if the user has previously tightened it to 0600, because the file is replaced wholesale (new inode each time).
@@ -56,7 +56,7 @@ The presence of security-related terminology alone is insufficient to establish 
 
 **Category type:** NON_SECURITY
 
-**Category description:** The issue has no identifiable security relevance, meaning that no security implications are explicitly stated or can be reasonably inferred from its technical details or potential consequences. It may concern ordinary software functionality, performance, usability, documentation, maintenance, or feature enhancements. Ordinary software crashes must be classified as NON_SECURITY unless the provided information explicitly states or reasonably supports a security-related cause or consequence, such as an exploitable memory corruption condition or attacker-induced denial of service.
+**Category description:** The issue report neither states nor reasonably implies security relevance. Examples include routine functional bugs, performance or usability issues, documentation, maintenance, and feature enhancements. Include ordinary crashes unless the report explicitly states or reasonably supports a security-related cause or consequence, such as exploitable memory corruption or attacker-induced denial of service.
 
 **Category examples:**
 - Limit Tab Row Count in VS Code.
