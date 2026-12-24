@@ -33,12 +33,10 @@ The presence of security-related terminology alone is insufficient to establish 
 **Category description:** The issue report explicitly identifies a security problem, task, or consequence, even without using the words “security” or “vulnerability.” Indicators include a security-related label, a specific CVE identifier, or a vulnerability identified by name. Include dependency updates that address a CVE and hardening tasks with an explicitly stated security purpose.
 
 **Category examples:**
-- [security vulnerability] Cross-Site Scripting (XSS) vulnerability.
 - CVE-2025-57803 claims to be patched in ImageMagick 7.1.2-2, but the fix is incomplete and ineffective. The latest version 7.1.2-5 remains vulnerable to the same integer overflow attack.
 - A heap buffer overflow in load_image_data() (kitty/kitty/graphics.c) allows any process that can write to the terminal's stdin to crash Kitty immediately.
 - A TOCTOU vulnerability exists in the SUID binary /usr/bin/mount from util-linux.
 - Repository content can impersonate the git directory, leading to arbitrary code execution.
-- Custom agents defined in opencode.json with explicit deny permissions have those permissions completely ignored when the agent is invoked via the OpenCode SDK. The agent can freely use denied tools.
 
 ## Category 2
 
