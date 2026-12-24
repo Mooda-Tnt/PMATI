@@ -30,7 +30,7 @@ The presence of security-related terminology alone is insufficient to establish 
 
 **Category type:** EXPLICIT_SECURITY
 
-**Category description:** The issue is explicitly framed as a security problem or security-related task, with its security relevance directly stated rather than inferred. It may contain a security-related label, reference a specific CVE identifier, explicitly mention a security vulnerability by name, or directly describe a security violation or an exploitable security consequence, even if the terms "security" or "vulnerability" are not explicitly used. Dependency updates performed to address a CVE and security hardening tasks whose security-related purpose is explicitly stated must also be classified as EXPLICIT_SECURITY.
+**Category description:** The issue is explicitly framed as a security problem or security-related task, with its security relevance directly stated rather than inferred. It may contain a security-related label, reference a specific CVE identifier, explicitly mention a security vulnerability by name, or directly describe a security consequence, even if the terms "security" or "vulnerability" are not explicitly used. Dependency updates performed to address a CVE and security hardening tasks whose security-related purpose is explicitly stated must also be classified as EXPLICIT_SECURITY.
 
 **Category examples:**
 - [security vulnerability] Cross-Site Scripting (XSS) vulnerability.
