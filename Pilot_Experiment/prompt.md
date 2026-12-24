@@ -57,9 +57,10 @@ The presence of security-related terminology alone is insufficient to establish 
 **Category description:** The issue report neither states nor reasonably implies security relevance. Examples include routine functional bugs, performance or usability issues, documentation, maintenance, and feature enhancements. Include ordinary crashes unless the report explicitly states or reasonably supports a security-related cause or consequence, such as exploitable memory corruption or attacker-induced denial of service.
 
 **Category examples:**
-- Limit Tab Row Count in VS Code.
-- Fix formatting errors in docstrings.
-- Grafana 11.5.3: Slow dashboard loading.
+- Wrapped tabs: Don't stretch the last tab to fill the remaining row.
+- Double click in empty bottom notebook area should create a new empty cell.
+- BUG: read_csv fails to finalize index when engine='pyarrow' and dtype is scalar (or dict without an index specified).
+- Password reveal CSS not working.
 
 # Classification Procedure
 
