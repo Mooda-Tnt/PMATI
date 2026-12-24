@@ -157,7 +157,18 @@ def audit(rows):
     labels = [r["label"] if isinstance(r["label"], list) else [r["label"]] for r in rows]
     return {
         "issues": len(rows),
+        "null_summaries": sum(r["summary"] is None for r in rows),
         "null_descriptions": sum(r["description"] is None for r in rows),
+        
+        "empty_summaries": sum(
+            isinstance(r["summary"], str) and not r["summary"].strip()
+            for r in rows
+        ),
+        
+        "empty_descriptions": sum(
+            isinstance(r["description"], str) and not r["description"].strip()
+            for r in rows
+        ),
         "rows_with_no_tags": sum(not any((t or "").strip() for t in tags) for tags in labels),
         "rows_with_class_names_as_tags": sum(
             any((t or "").strip().upper() in CLASSES for t in tags) for tags in labels),
