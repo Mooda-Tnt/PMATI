@@ -331,8 +331,6 @@ Apply the classification categories in the following order:
 2. **IMPLICIT_SECURITY:** If the criteria for EXPLICIT_SECURITY are not satisfied, determine whether the issue satisfies the criteria for IMPLICIT_SECURITY. If so, assign this category and stop.
 3. **NON_SECURITY:** If neither explicit nor implicit security relevance can be established, classify the issue as NON_SECURITY.
 
-When the available information is insufficient to establish security relevance, classify the issue as NON_SECURITY and explicitly indicate the insufficiency of information in the justification.
-
 # Input
 
 The issue report will be provided as a single JSON object containing the following fields:
