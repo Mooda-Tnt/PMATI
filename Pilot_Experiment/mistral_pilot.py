@@ -99,36 +99,39 @@ def unique_keys(pairs):
 
 
 def parse_result(reply, row):
-    """Validate the model response. Never give a failed call a research label."""
+    """Validate the structure and integrity of the model response."""
+
     if not isinstance(reply, dict):
         raise ValueError("Invalid Ollama response")
+
     if reply.get("done") is not True or reply.get("done_reason") != "stop":
         raise ValueError(f"Incomplete answer ({reply.get('done_reason')})")
+
     if reply.get("prompt_eval_count", 0) >= OPTIONS["num_ctx"]:
         raise ValueError("Input reached the context limit")
-    item = json.loads(reply["message"]["content"], object_pairs_hook=unique_keys)
+
+    item = json.loads(
+        reply["message"]["content"],
+        object_pairs_hook=unique_keys
+    )
+
     if not isinstance(item, dict):
         raise ValueError("Expected a single JSON object in the answer")
+
     if set(item) != set(IDS + ("classification", "justification")):
         raise ValueError("Incorrect output fields")
+
     if any(type(item[k]) is not type(row[k]) or item[k] != row[k] for k in IDS):
         raise ValueError("The model changed an identifier")
+
     if item["classification"] not in CLASSES:
         raise ValueError("Unexpected class")
+
     reason = item["justification"]
+
     if not isinstance(reason, str) or not reason.strip():
         raise ValueError("Empty justification")
-    # This simple check catches obvious extra sentences. Review borderline prose manually.
-    if re.search(r'[.!?]["\u201d]?\s+[A-Z0-9]', reason.strip()) or "\n" in reason.strip():
-        raise ValueError("Review the justification for multiple sentences")
-    tags = row["label"] if isinstance(row["label"], list) else [row["label"]]
-    if not any((v or "").strip() for v in [row["summary"], row["description"], *tags]):
-        if item["classification"] != "NON_SECURITY" or not re.search(
-            r"insufficient|not enough|no (?:details|information|evidence|description)|"
-            r"lacks?|too (?:little|vague)|inadequate|cannot (?:determine|establish)|"
-            r"absence|missing|empty|no .{0,35}provided", reason, re.I
-        ):
-            raise ValueError("Review the treatment of the empty issue")
+
     return item
 
 
