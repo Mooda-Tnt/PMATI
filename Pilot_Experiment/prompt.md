@@ -4,7 +4,7 @@ You are a software security expert responsible for classifying software issue re
 
 # Task
 
-You will be provided with a CSV file containing issue reports with the following fields: repo_name, project_name, issue_id, summary, description, and label. The definition of each field is provided in the Input section.
+You will be provided with an issue report in JSON format containing the following fields: repo_name, project_name, issue_id, summary, description, and label. The definition of each field is provided in the Input section.
 
 Refer to the Definition section to determine what constitutes a security-related issue and apply this definition consistently throughout the classification process.
 
@@ -74,7 +74,7 @@ When the available information is insufficient to establish security relevance, 
 
 # Input
 
-The provided CSV file contains the following columns:
+Each issue report will be provided as a JSON object containing the following fields:
 
 - **repo_name:** The name of the repository to which the issue belongs.
 - **project_name:** The name of the project to which the issue belongs.
