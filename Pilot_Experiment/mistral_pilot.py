@@ -91,11 +91,6 @@ def chat(row):
     return local_api("/api/chat", make_request(row))
 
 
-def classify(issue):
-    """Return one validated result as a Python dictionary."""
-    return parse_result(chat(issue), issue)
-
-
 def unique_keys(pairs):
     data = dict(pairs)
     if len(data) != len(pairs):
@@ -135,31 +130,6 @@ def parse_result(reply, row):
         ):
             raise ValueError("Review the treatment of the empty issue")
     return item
-
-
-def examples():
-    """A-F reproduce the earlier scenarios. G-I add three independent checks."""
-    title = "Users can access invoices belonging to other customers."
-    text = ("When I log into my account and open the invoices section,\n"
-            "I can see and download invoices belonging to other customers")
-    original = text + "\nwithout their permission."
-    sort_title = "Invoices appear in the wrong order"
-    sort_detail = "My invoices are sorted from oldest to newest. I selected newest first."
-    reports = [
-        ("A", title, original, ""),
-        ("B", title, text + ".", ""),
-        ("C", title, original + "\nThis is a broken access control vulnerability.", ""),
-        ("D", "Invoice list after sign-in", text + ".", ""),
-        ("E", sort_title, sort_detail, ""),
-        ("F", "Typo in the Security tab",
-         "Correct the spelling of the heading. The settings and their behavior stay the same.", ""),
-        ("G", "Include tenant ID in the invoice cache key",
-         "Invoice numbers restart at 1 for every tenant. The shared cache uses the invoice number alone.", ""),
-        ("H", "Unexpected behavior", "", ""),
-        ("I", sort_title, sort_detail, "security"),
-    ]
-    for key, summary, description, label in reports:
-        yield dict(zip(FIELDS, ("DEMO", "PILOT", key, summary, description, label)))
 
 
 def load_issues(path, limit):
@@ -210,8 +180,7 @@ def run_info(args):
     return {
         "model": MODEL, "digest": model["digest"], "ollama": version,
         "options": OPTIONS, "prompt_sha256": sha256(PROMPT.encode()).hexdigest(),
-        "input": (args.json.name if args.json
-                  else "demo A-I" if args.demo else "demo A"),
+        "input": args.json.name,
         "limit": args.limit, "columns": FIELDS, "reports_per_call": 1,
         "model_input": "JSON object", "model_output": "JSON object",
     }
@@ -220,9 +189,7 @@ def run_info(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    group = parser.add_mutually_exclusive_group()
-    group.add_argument("--json", type=Path, help="UTF-8 issue object or array, or - for stdin")
-    group.add_argument("--demo", action="store_true", help="Run the nine synthetic examples")
+    parser.add_argument("--json", type=Path, required=True, help="JSON issue or array, or - for stdin")
     parser.add_argument("--limit", type=int, help="Use the first N issues")
     parser.add_argument("--ctx", type=int, default=4096, help="Context in tokens (default 4096)")
     parser.add_argument("--out", type=Path, help="New run directory")
@@ -238,11 +205,7 @@ def main():
     OPTIONS["num_ctx"] = args.ctx
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-    if args.json:
-        rows, batch = load_issues(args.json, args.limit)
-    else:
-        batch = args.demo
-        rows = list(islice(examples(), args.limit if batch else 1))
+    rows, batch = load_issues(args.json, args.limit)
     stats = audit(rows)
     if args.audit or args.show_request or args.show_issue:
         preview = stats if args.audit else make_request(rows[0]) if args.show_request else rows[0]
