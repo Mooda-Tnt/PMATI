@@ -1,4 +1,4 @@
-## Keyword-Based Retrieval of Potential Security-Related Issues
+## 1. Keyword-Based Retrieval of Potential Security-Related Issues
 
 Retrieves potentially security-related issues from a selected project through case-insensitive keyword matching across issue summaries, descriptions, and labels. Returns the repository name, project name, issue ID, labels, summary, and description for further analysis.
 
@@ -55,7 +55,7 @@ Retrieves potentially security-related issues from a selected project through ca
 ]
 ```
 
-## Keyword-Based Retrieval of Potential Non-Security-Related Issues
+## 2. Keyword-Based Retrieval of Potential Non-Security-Related Issues
 Retrieves potentially non-security-related issues from a selected project by excluding issues that match security-related keywords through case-insensitive matching across issue summaries, descriptions, and labels. Returns the repository name, project name, issue ID, labels, summary, and description for further analysis.
 
 ```
@@ -111,7 +111,7 @@ Retrieves potentially non-security-related issues from a selected project by exc
 ]
 ```
 
-## Project-Level Distribution of Potential Security-Related Issues
+## 3. Project-Level Distribution of Potential Security-Related Issues
 
 Identifies potentially security-related issues through case-insensitive keyword matching across issue summaries, descriptions, and labels. Groups the results by project and reports the total issue count, number of security candidates, number of other issues, and percentage of security candidates, sorted by security candidates count in descending order.
 
@@ -263,7 +263,7 @@ Identifies potentially security-related issues through case-insensitive keyword 
 ]
 ```
 
-## Repository-Level Distribution of Potential Security-Related Issues
+## 4. Repository-Level Distribution of Potential Security-Related Issues
 
 Identifies potentially security-related issues through case-insensitive keyword matching across issue summaries, descriptions, and labels. Aggregates the results at the repository level and reports the total issue count, number of security candidates, number of other issues, and percentage of security candidates for each repository. The results are sorted by security candidates count in descending order. The execution timeout (`maxTimeMS`) should be adjusted as needed.
 
@@ -436,7 +436,7 @@ results.sort((a, b) => b.securityCandidates - a.securityCandidates);
 printjson(results);
 ```
 
-## Field Completeness Assessment Across Candidate Repositories
+## 5. Field Completeness Assessment Across Candidate Repositories
 
 This query evaluates the completeness of selected issue-management fields by classifying their values as populated, empty, null, or missing. It calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent empirical analysis. The hardcoded repository name in the `$project` stage must be updated accordingly before executing the query against each repository's collection.
 ```
@@ -624,7 +624,7 @@ This query evaluates the completeness of selected issue-management fields by cla
 ]
 ```
 
-## Field Completeness Assessment of Candidate Security-Related Issues
+## 6. Field Completeness Assessment of Candidate Security-Related Issues
 
 This query evaluates the completeness of selected issue-management fields for issues identified as potentially security-related through keyword-based filtering. It classifies field values as populated, empty, null, or missing and calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent empirical analysis. The hardcoded repository name in the `$project` stage must be updated accordingly before executing the query against each repository's collection.
 
@@ -842,7 +842,7 @@ This query evaluates the completeness of selected issue-management fields for is
 ]
 ```
 
-## Field Completeness Assessment of Candidate Non-Security-Related Issues
+## 7. Field Completeness Assessment of Candidate Non-Security-Related Issues
 
 This query evaluates the completeness of selected issue-management fields for issues that do not match the predefined security-related keywords. It classifies field values as populated, empty, null, or missing and calculates the percentage of populated values for each field to assess the suitability of candidate repositories for subsequent comparative empirical analysis. The hardcoded repository name in the `$project` stage must be updated accordingly before executing the query against each repository's collection.
 
