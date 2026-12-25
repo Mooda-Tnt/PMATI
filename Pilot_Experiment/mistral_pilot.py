@@ -1,6 +1,5 @@
 import argparse
 import json
-import re
 import sys
 from hashlib import sha256
 from http.client import HTTPConnection, HTTPException
