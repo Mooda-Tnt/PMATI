@@ -54,7 +54,7 @@ The presence of security-related terminology alone is insufficient to establish 
 
 **Category type:** NON_SECURITY
 
-**Category description:** The issue report neither states nor reasonably implies security relevance. Examples include routine functional bugs, performance or usability issues, documentation, maintenance, and feature enhancements. Include ordinary crashes unless the report explicitly states or reasonably supports a security-related cause or consequence, such as exploitable memory corruption or attacker-induced denial of service.
+**Category description:** The issue report neither states nor reasonably implies security relevance. Examples include routine functional bugs, performance or usability issues, documentation, maintenance, and feature enhancements. Include ordinary crashes unless the report explicitly states or reasonably supports a security-related cause or consequence, such as exploitable memory corruption or an attacker-controlled source of input.
 
 **Category examples:**
 - Wrapped tabs: Don't stretch the last tab to fill the remaining row.
