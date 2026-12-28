@@ -1,5 +1,6 @@
 import argparse
 import json
+import time
 import sys
 from hashlib import sha256
 from http.client import HTTPConnection, HTTPException
@@ -11,7 +12,6 @@ OPTIONS = {"temperature": 0, "seed": 42, "num_ctx": 4096, "num_predict": 256}
 IDS = ("repo_name", "project_name", "issue_id")
 FIELDS = IDS + ("summary", "description", "label")
 CLASSES = ["EXPLICIT_SECURITY", "IMPLICIT_SECURITY", "NON_SECURITY"]
-
 
 def select_issue(data):
     """Pass only the required six fields, retaining their values and JSON types."""
@@ -36,7 +36,6 @@ def select_issue(data):
         raise ValueError("label must be a string, a list of strings or null")
     return {key: data[key] for key in FIELDS}
 
-
 def output_schema(row):
     """Constrain the five output fields, including the exact three identifiers."""
     properties = {
@@ -51,7 +50,6 @@ def output_schema(row):
         "required": list(properties),
         "additionalProperties": False,
     }
-
 
 def make_request(row):
     """Ollama expects message content to be a string. Encode the issue once."""
@@ -69,7 +67,6 @@ def make_request(row):
         "shift": False,
     }
 
-
 def local_api(path, payload=None):
     """Call only the local Ollama service, using Python's standard library."""
     conn = HTTPConnection("127.0.0.1", 11434, timeout=300)
@@ -85,17 +82,14 @@ def local_api(path, payload=None):
     finally:
         conn.close()
 
-
 def chat(row):
     return local_api("/api/chat", make_request(row))
-
 
 def unique_keys(pairs):
     data = dict(pairs)
     if len(data) != len(pairs):
         raise ValueError("Repeated JSON property")
     return data
-
 
 def parse_result(reply, row):
     """Validate the structure and integrity of the model response."""
@@ -133,7 +127,6 @@ def parse_result(reply, row):
 
     return item
 
-
 def load_issues(path, limit):
     raw = sys.stdin.buffer.read() if str(path) == "-" else path.read_bytes()
     data = json.loads(raw.decode("utf-8-sig"), object_pairs_hook=unique_keys)
@@ -153,7 +146,6 @@ def load_issues(path, limit):
         seen.add(key)
         rows.append(row)
     return rows, batch
-
 
 def audit(rows):
     labels = [r["label"] if isinstance(r["label"], list) else [r["label"]] for r in rows]
@@ -177,12 +169,10 @@ def audit(rows):
         "max_description_characters": max(len(r["description"] or "") for r in rows),
     }
 
-
 def save(path, value):
     temp = path.with_suffix(".tmp")
     temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(path)
-
 
 def run_info(args):
     version = local_api("/api/version")["version"]
@@ -198,10 +188,14 @@ def run_info(args):
         "model_input": "JSON object", "model_output": "JSON object",
     }
 
+def elapsed_time(start_time):
+    elapsed = int(time.perf_counter() - start_time)
+    hours, remainder = divmod(elapsed, 3600)
+    minutes, seconds = divmod(remainder, 60)
+    return f"{hours:02d}.{minutes:02d}.{seconds:02d}"
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__,
-                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--json", type=Path, required=True, help="JSON issue or array, or - for stdin")
     parser.add_argument("--limit", type=int, help="Use the first N issues")
     parser.add_argument("--ctx", type=int, default=4096, help="Context in tokens (default 4096)")
@@ -211,19 +205,24 @@ def main():
     inspect.add_argument("--show-issue", action="store_true")
     inspect.add_argument("--audit", action="store_true")
     args = parser.parse_args()
+    
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
+        
     if not 1 <= args.ctx <= 32768:
         parser.error("--ctx must be between 1 and 32768")
+        
     OPTIONS["num_ctx"] = args.ctx
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+        
     rows, batch = load_issues(args.json, args.limit)
     stats = audit(rows)
     if args.audit or args.show_request or args.show_issue:
         preview = stats if args.audit else make_request(rows[0]) if args.show_request else rows[0]
         print(json.dumps(preview, ensure_ascii=False, indent=2))
         return 0
+        
     if args.out:
         if args.out.exists():
             parser.error("Choose a new output directory to protect previous runs")
@@ -397,3 +396,5 @@ if __name__ == "__main__":
         sys.exit("Start Ollama on the Windows PC and try again.")
     except (RuntimeError, OSError, HTTPException, KeyError, TypeError, ValueError) as error:
         sys.exit(f"Error - {error}")
+    finally:
+        print(f"Total elapsed time: {elapsed_time(start_time)}", file=sys.stderr)
