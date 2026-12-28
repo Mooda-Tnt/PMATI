@@ -44,8 +44,8 @@ python -u .\mistral_pilot.py --json .\input.json --out .\Pilot_Run_Original 2>&1
 
 ## Execution Output
 
-- `Pilot_Run_Original/` — Generated experimental artifacts.
-- `terminal_output.log` — Standard output and standard error, including execution progress and elapsed time.
+- [Pilot_Run_Original](./Pilot_Run_Original/) — Generated experimental artifacts.
+- [terminal_output.log](./terminal_output.log)` — Standard output and standard error, including execution progress and elapsed time.
 
 The total elapsed time is reported in HH.MM.SS format (Hours.Minutes.Seconds), measured from immediately before the invocation of main() until its completion or failure.
 
