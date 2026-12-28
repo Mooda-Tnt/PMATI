@@ -4,7 +4,7 @@
 
 ### Overview
 
-To generate the samples to be provided to the LLM during the pilot study, the corresponding security and non-security candidate records from the four selected repositories in `JiraResearchDB` were exported as JSON files through MongoDB Compass using Queries #1 and #2 from the QUEIRY.md file. The resulting eight JSON files were then provided as inputs to the Python sampling script, [select_random_entries.py](./select_random_entries.py).
+To generate the samples to be provided to the LLM during the pilot study, the corresponding security and non-security candidate records from the four selected repositories in `JiraResearchDB` were exported as JSON files through MongoDB Compass using Queries #1 and #2 from the [Queries.md](../Queries.md) file. The resulting eight JSON files were then provided as inputs to the Python sampling script, [select_random_entries.py](./select_random_entries.py).
 
 ### Execution Environment
 
