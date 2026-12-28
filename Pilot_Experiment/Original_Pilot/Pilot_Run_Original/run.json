@@ -1,0 +1,35 @@
+{
+  "model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+  "ollama": "0.40.25",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 256
+  },
+  "prompt_sha256": "7e5c73669fa20962ff28ac52a950b46368844fb215b6f5fc6152b2343a66eef8",
+  "input": "final_entries.json",
+  "limit": null,
+  "columns": [
+    "repo_name",
+    "project_name",
+    "issue_id",
+    "summary",
+    "description",
+    "label"
+  ],
+  "reports_per_call": 1,
+  "model_input": "JSON object",
+  "model_output": "JSON object",
+  "audit": {
+    "issues": 48,
+    "null_summaries": 0,
+    "null_descriptions": 3,
+    "empty_summaries": 0,
+    "empty_descriptions": 0,
+    "rows_with_no_tags": 32,
+    "rows_with_class_names_as_tags": 0,
+    "max_description_characters": 29489
+  }
+}
