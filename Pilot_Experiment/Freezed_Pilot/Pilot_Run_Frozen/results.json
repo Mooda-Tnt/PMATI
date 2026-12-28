@@ -1,0 +1,338 @@
+[
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Confluence Server and Data Center",
+    "issue_id": "61165",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns documentation, not security."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Confluence Cloud",
+    "issue_id": "358538",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns a user interface problem, not a security issue."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Tool Suite",
+    "issue_id": "72809",
+    "classification": "NON_SECURITY",
+    "justification": "The issue describes a runtime exception that does not appear to have security implications."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Server and Data Center",
+    "issue_id": "627611",
+    "classification": "NON_SECURITY",
+    "justification": "The issue suggests providing checksums for downloaded files, which is a common practice for ensuring data integrity but does not directly relate to software security."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Bamboo",
+    "issue_id": "1817370",
+    "classification": "EXPLICIT_SECURITY",
+    "justification": "The issue explicitly mentions a local file disclosure vulnerability in Atlassian Bamboo."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "CXF",
+    "issue_id": "12681157",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes a potential dependency conflict that could lead to unexpected behavior or exceptions, which may impact the security of the application."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Wicket",
+    "issue_id": "12496856",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns a performance or usability issue related to serialization, not a security problem."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "JBoss Enterprise Application Platform",
+    "issue_id": "12693144",
+    "classification": "EXPLICIT_SECURITY",
+    "justification": "The issue explicitly mentions 'SecurityManager' and 'resolveClass', which are security-related concepts."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "69634",
+    "classification": "NON_SECURITY",
+    "justification": "The issue describes a request for a feature enhancement to improve the ordering of configurations, which is not security-related."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "OpenShift Logging",
+    "issue_id": "13381514",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes a change to propagate a token from the UI to the ES service, which could potentially expose sensitive data if not properly secured."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Integration",
+    "issue_id": "36340",
+    "classification": "NON_SECURITY",
+    "justification": "The issue describes a problem with task scheduling and task cancellation, which does not indicate a security concern."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Solr",
+    "issue_id": "12605638",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes an ArrayIndexOutOfBoundsException, which could potentially lead to unintended behavior or security vulnerabilities."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "JBoss Enterprise Application Platform",
+    "issue_id": "12639957",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue concerns the missing of roles/groups in the authenticated subject, which could potentially lead to unauthorized access."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Hadoop Common",
+    "issue_id": "12419640",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns a functional limitation in TupleWritable, not a security concern."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Kylin",
+    "issue_id": "13097891",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes a Kerberos permissions problem when building a cube, which could potentially lead to unauthorized access."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Wicket",
+    "issue_id": "13165339",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns the propagation of events to behaviors, which does not directly relate to software security."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "27410",
+    "classification": "NON_SECURITY",
+    "justification": "The issue describes a compilation error related to generic types and aspect weaving, which does not indicate a security concern."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "Errai",
+    "issue_id": "12427592",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes a problem with Seam 3 modules and Errai-cdi, which could potentially allow unauthorized access if an attacker can manipulate the dependencies."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Software Cloud",
+    "issue_id": "782931",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns routine functional improvements and does not state or reasonably imply security relevance."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Security",
+    "issue_id": "43115",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue concerns a potential security vulnerability due to a method being protected final, which contradicts the javadoc comment suggesting it should be modifiable."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Flink",
+    "issue_id": "12783177",
+    "classification": "NON_SECURITY",
+    "justification": "The issue does not state or reasonably imply security relevance, as it concerns the addition of a machine learning algorithm."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "WINDUP - Red Hat Application Migration Toolkit",
+    "issue_id": "12555088",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes a multithreaded decompilation, which could potentially lead to security vulnerabilities if not properly managed."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Bitbucket Cloud",
+    "issue_id": "1389309",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns the update of .NETCore SDK for building applications, which is a routine functional task and not security-related."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Felix",
+    "issue_id": "12437519",
+    "classification": "NON_SECURITY",
+    "justification": "The issue does not state or reasonably imply security relevance, as it concerns a functional bug in the boot delegation routine."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "FeedHenry",
+    "issue_id": "12701646",
+    "classification": "NON_SECURITY",
+    "justification": "The issue summary and description do not indicate any security-related problem, task, or consequence."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Software Server and Data Center",
+    "issue_id": "90781",
+    "classification": "NON_SECURITY",
+    "justification": "The issue does not state or reasonably imply security relevance, as it concerns a functional bug related to the display of new cards."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring for Apache Hadoop",
+    "issue_id": "44780",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes a potential security risk due to incorrect file handling, which could lead to unauthorized access or file not found errors."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Cloud",
+    "issue_id": "409839",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes a security token requirement for accessing Salesforce, which could potentially be bypassed by non-sysadmin users."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "Tools (JBoss Tools)",
+    "issue_id": "12681143",
+    "classification": "NON_SECURITY",
+    "justification": "The issue describes a new and noteworthy feature for a software update, which is not security-related."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "22407",
+    "classification": "NON_SECURITY",
+    "justification": "The issue describes a functional problem with the handling of JarURLConnection, which does not indicate a security concern."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "FUSE Mediation Router",
+    "issue_id": "12525139",
+    "classification": "NON_SECURITY",
+    "justification": "The issue does not explicitly or implicitly state security relevance, as it concerns missing field in RestResources class in Camel salesforce component."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Security",
+    "issue_id": "29798",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns a broken link to the tutorial source code, which does not involve security."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "67257",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes a potential string index out-of-bounds exception, which could lead to unpredictable behavior or security vulnerabilities."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Apache Whirr (retired)",
+    "issue_id": "12513957",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes the addition of a security group option, which could be related to network security."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Batch",
+    "issue_id": "46246",
+    "classification": "NON_SECURITY",
+    "justification": "The issue describes a performance issue related to the storage of StepExecutionContexts, not a security concern."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Server and Data Center",
+    "issue_id": "19702",
+    "classification": "NON_SECURITY",
+    "justification": "The issue does not involve security-related terminology, and the error message does not indicate a security vulnerability or consequence."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Solr",
+    "issue_id": "13176938",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns a functional problem with asserts failing due to connection issues, which does not have a direct security implication."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "31824",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue involves a type mismatch that could potentially allow unauthorized access or manipulation of the request."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Qpid",
+    "issue_id": "12662925",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns the encoding of dynamic languages, but it does not explicitly or implicitly state security relevance."
+  },
+  {
+    "repo_name": "issues.apache.org",
+    "project_name": "Oozie",
+    "issue_id": "12659745",
+    "classification": "NON_SECURITY",
+    "justification": "The issue does not state or reasonably imply security relevance, as it concerns table partitioning and database purging, which are non-security related tasks."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "Tools (JBoss Tools)",
+    "issue_id": "12685899",
+    "classification": "NON_SECURITY",
+    "justification": "The issue summary does not indicate a security-related problem or consequence."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Server and Data Center",
+    "issue_id": "34454",
+    "classification": "NON_SECURITY",
+    "justification": "The issue does not explicitly or implicitly state security relevance, as it concerns a Word export view failing in Websphere."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "OpenShift Builds",
+    "issue_id": "12999164",
+    "classification": "IMPLICIT_SECURITY",
+    "justification": "The issue describes a security concern about running root containers without user namespaces, which increases the attack surface of a cluster."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Confluence Cloud",
+    "issue_id": "863915",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns a functional bug related to animating PNG files on Chrome desktop, which does not indicate a security-related problem."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "JBoss Enterprise Application Platform",
+    "issue_id": "12721035",
+    "classification": "NON_SECURITY",
+    "justification": "The issue describes a functional problem with JSP compilation, not a security-related issue."
+  },
+  {
+    "repo_name": "issues.redhat.com",
+    "project_name": "WildFly Elytron",
+    "issue_id": "14379519",
+    "classification": "NON_SECURITY",
+    "justification": "The issue does not state or reasonably imply security relevance. It concerns a feature enhancement for the blog search functionality."
+  },
+  {
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "56713",
+    "classification": "NON_SECURITY",
+    "justification": "The issue concerns a poor error message in the Jackson parsing, which is not directly related to security."
+  },
+  {
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Software Server and Data Center",
+    "issue_id": "583869",
+    "classification": "NON_SECURITY",
+    "justification": "The issue describes a problem with old data affecting bulk move operations, which does not indicate a security concern."
+  }
+]
