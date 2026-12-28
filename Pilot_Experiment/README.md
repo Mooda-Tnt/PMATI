@@ -4,7 +4,7 @@
 
 ### Overview
 
-To generate the samples to be provided to the LLM during the pilot study, the corresponding security and non-security candidate records from the four selected repositories in `JiraResearchDB` were exported as JSON files through MongoDB Compass using Queries #1 and #2 from the QUEIRY.md file. The resulting eight JSON files were then provided as inputs to the Python sampling script, `select_random_entries.py`.
+To generate the samples to be provided to the LLM during the pilot study, the corresponding security and non-security candidate records from the four selected repositories in `JiraResearchDB` were exported as JSON files through MongoDB Compass using Queries #1 and #2 from the QUEIRY.md file. The resulting eight JSON files were then provided as inputs to the Python sampling script, [select_random_entries.py](./select_random_entries.py).
 
 ### Execution Environment
 
@@ -31,7 +31,7 @@ Run the following command in PowerShell from the directory containing the script
 ### Note
 
 - To reproduce the same sample, provide the JSON files to the sampling script in the exact order specified above.
-- To reproduce the same sample in CSV format, export the issue reports from MongoDB as CSV files and provide the resulting files to `select_random_entries_csv.py` in the same order specified above.
+- To reproduce the same sample in CSV format, export the issue reports from MongoDB as CSV files and provide the resulting files to [select_random_entries_csv.py](./select_random_entries_csv.py) in the same order specified above.
 
 ## Pilot Study Code and Results
 
