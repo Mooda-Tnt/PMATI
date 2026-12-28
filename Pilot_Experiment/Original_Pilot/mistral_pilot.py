@@ -390,6 +390,7 @@ Here is an example for your reference:
 
 
 if __name__ == "__main__":
+    start_time = time.perf_counter()
     try:
         sys.exit(main())
     except ConnectionRefusedError:
