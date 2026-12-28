@@ -42,7 +42,9 @@ The presence of security-related terminology alone is insufficient to establish 
 
 **Category type:** IMPLICIT_SECURITY
 
-**Category description:** The issue report does not explicitly state its security relevance, but that relevance can reasonably be inferred from its technical details or potential consequences. Possible indicators include missing input validation, improper handling of permissions or tokens, and unsafe defaults. Include hardening tasks whose security purpose can only be reasonably inferred.
+**Category description:** The issue report does not explicitly state its security relevance, security consequences, or security purpose, but its security relevance can reasonably be inferred from its technical details or potential consequences. Possible indicators include missing input validation, improper handling of permissions or tokens, and unsafe defaults. Include hardening tasks whose security purpose can only be reasonably inferred.
+
+
 
 **Category examples:**
 - ~/.railway/config.json stores live credentials (user.accessToken, user.refreshToken, user.token), but the CLI writes it with mode 0644 (world-readable). Every rewrite — login, project link, MCP server activity — resets the file to 0644 even if the user has previously tightened it to 0600, because the file is replaced wholesale (new inode each time).
@@ -66,7 +68,7 @@ The presence of security-related terminology alone is insufficient to establish 
 
 Apply the classification categories in the following order:
 
-1. **EXPLICIT_SECURITY:** Determine whether the issue satisfies the criteria for EXPLICIT_SECURITY. If the security purpose is not explicitly stated in the issue report, proceed to Step 2, even if the security implications are technically evident. Otherwise, if the criteria are satisfied, assign this category and stop.
+1. **EXPLICIT_SECURITY:** Determine whether the issue satisfies the criteria for EXPLICIT_SECURITY. If so, assign this category and stop.
 2. **IMPLICIT_SECURITY:** If the criteria for EXPLICIT_SECURITY are not satisfied, determine whether the issue satisfies the criteria for IMPLICIT_SECURITY. If so, assign this category and stop.
 3. **NON_SECURITY:** If neither explicit nor implicit security relevance can be established, classify the issue as NON_SECURITY.
 
