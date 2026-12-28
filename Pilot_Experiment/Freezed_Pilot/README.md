@@ -40,8 +40,8 @@ The script requires a new output directory. For subsequent runs, change both the
 
 ## Execution Output
 
-- `Pilot_Run_Frozen/` — Generated experimental artifacts.
-- `terminal_output.log` — Standard output and standard error, including execution progress and elapsed time.
+- [Pilot_Run_Frozen](./Pilot_Run_Frozen) — Generated experimental artifacts.
+- [terminal_output.log](./terminal_output.log) — Standard output and standard error, including execution progress and elapsed time.
 
 The script reports total elapsed time in `HH.MM.SS` format (hours, minutes, seconds), measured from immediately before calling `main()` until it completes or fails.
 
