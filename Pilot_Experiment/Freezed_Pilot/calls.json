@@ -1,0 +1,1154 @@
+[
+  {
+    "record": 1,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Confluence Server and Data Center",
+    "issue_id": "61165",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:57:01.3936032Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Confluence Server and Data Center\",\n\"issue_id\": \"61165\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns documentation, not security.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 26677549900,
+      "load_duration": 4168241300,
+      "prompt_eval_count": 2079,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 15231210000,
+      "eval_count": 71,
+      "eval_duration": 7267337000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 2,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Confluence Cloud",
+    "issue_id": "358538",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:57:14.0747166Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Confluence Cloud\",\n\"issue_id\": \"358538\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns a user interface problem, not a security issue.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 12663879200,
+      "load_duration": 8137800,
+      "prompt_eval_count": 2083,
+      "prompt_eval_cached_count": 1849,
+      "prompt_eval_duration": 2076793000,
+      "eval_count": 74,
+      "eval_duration": 10567877000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 3,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Tool Suite",
+    "issue_id": "72809",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:57:37.5979926Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Tool Suite\",\n\"issue_id\": \"72809\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue describes a runtime exception that does not appear to have security implications.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 23517206400,
+      "load_duration": 11509600,
+      "prompt_eval_count": 3586,
+      "prompt_eval_cached_count": 1834,
+      "prompt_eval_duration": 13970884000,
+      "eval_count": 72,
+      "eval_duration": 9510856000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 4,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Server and Data Center",
+    "issue_id": "627611",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:57:49.7976104Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Jira Server and Data Center\",\n\"issue_id\": \"627611\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue suggests providing checksums for downloaded files, which is a common practice for ensuring data integrity but does not directly relate to software security.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 12174745800,
+      "load_duration": 10480400,
+      "prompt_eval_count": 2080,
+      "prompt_eval_cached_count": 1834,
+      "prompt_eval_duration": 2159852000,
+      "eval_count": 93,
+      "eval_duration": 9991437000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 5,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Bamboo",
+    "issue_id": "1817370",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:57:59.7933759Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Bamboo\",\n\"issue_id\": \"1817370\",\n\"classification\": \"EXPLICIT_SECURITY\",\n\"justification\": \"The issue explicitly mentions a local file disclosure vulnerability in Atlassian Bamboo.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 9990913900,
+      "load_duration": 7444300,
+      "prompt_eval_count": 1972,
+      "prompt_eval_cached_count": 1846,
+      "prompt_eval_duration": 1212466000,
+      "eval_count": 84,
+      "eval_duration": 8760202000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 6,
+    "repo_name": "issues.apache.org",
+    "project_name": "CXF",
+    "issue_id": "12681157",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:58:13.7625087Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"CXF\",\n\"issue_id\": \"12681157\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes a potential dependency conflict that could lead to unexpected behavior or exceptions, which may impact the security of the application.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 13941694400,
+      "load_duration": 7078600,
+      "prompt_eval_count": 2391,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 4538888000,
+      "eval_count": 86,
+      "eval_duration": 9384552000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 7,
+    "repo_name": "issues.apache.org",
+    "project_name": "Wicket",
+    "issue_id": "12496856",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:58:22.8061452Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Wicket\",\n\"issue_id\": \"12496856\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns a performance or usability issue related to serialization, not a security problem.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 9038174400,
+      "load_duration": 7465400,
+      "prompt_eval_count": 1960,
+      "prompt_eval_cached_count": 1843,
+      "prompt_eval_duration": 1170381000,
+      "eval_count": 77,
+      "eval_duration": 7848102000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 8,
+    "repo_name": "issues.redhat.com",
+    "project_name": "JBoss Enterprise Application Platform",
+    "issue_id": "12693144",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:58:32.8178185Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"JBoss Enterprise Application Platform\",\n\"issue_id\": \"12693144\",\n\"classification\": \"EXPLICIT_SECURITY\",\n\"justification\": \"The issue explicitly mentions 'SecurityManager' and 'resolveClass', which are security-related concepts.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10006665800,
+      "load_duration": 8125700,
+      "prompt_eval_count": 1914,
+      "prompt_eval_cached_count": 1833,
+      "prompt_eval_duration": 960140000,
+      "eval_count": 87,
+      "eval_duration": 9027730000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 9,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "69634",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:58:43.9319056Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Framework\",\n\"issue_id\": \"69634\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue describes a request for a feature enhancement to improve the ordering of configurations, which is not security-related.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 11109852800,
+      "load_duration": 7529200,
+      "prompt_eval_count": 2123,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 2630817000,
+      "eval_count": 80,
+      "eval_duration": 8460007000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 10,
+    "repo_name": "issues.redhat.com",
+    "project_name": "OpenShift Logging",
+    "issue_id": "13381514",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:58:55.3177183Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"OpenShift Logging\",\n\"issue_id\": \"13381514\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes a change to propagate a token from the UI to the ES service, which could potentially expose sensitive data if not properly secured.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 11379756600,
+      "load_duration": 9245000,
+      "prompt_eval_count": 1970,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1389241000,
+      "eval_count": 92,
+      "eval_duration": 9969072000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 11,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Integration",
+    "issue_id": "36340",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:59:09.280774Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Integration\",\n\"issue_id\": \"36340\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue describes a problem with task scheduling and task cancellation, which does not indicate a security concern.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 13957580300,
+      "load_duration": 10267200,
+      "prompt_eval_count": 2511,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 5569235000,
+      "eval_count": 78,
+      "eval_duration": 8357808999
+    },
+    "status": "ok"
+  },
+  {
+    "record": 12,
+    "repo_name": "issues.apache.org",
+    "project_name": "Solr",
+    "issue_id": "12605638",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:59:39.4177787Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Solr\",\n\"issue_id\": \"12605638\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes an ArrayIndexOutOfBoundsException, which could potentially lead to unintended behavior or security vulnerabilities.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 30132200500,
+      "load_duration": 7906400,
+      "prompt_eval_count": 4077,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 18088877000,
+      "eval_count": 86,
+      "eval_duration": 12018308000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 13,
+    "repo_name": "issues.redhat.com",
+    "project_name": "JBoss Enterprise Application Platform",
+    "issue_id": "12639957",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T12:59:56.4816514Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"JBoss Enterprise Application Platform\",\n\"issue_id\": \"12639957\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue concerns the missing of roles/groups in the authenticated subject, which could potentially lead to unauthorized access.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 17058369200,
+      "load_duration": 8156200,
+      "prompt_eval_count": 2662,
+      "prompt_eval_cached_count": 1833,
+      "prompt_eval_duration": 6549077000,
+      "eval_count": 90,
+      "eval_duration": 10309644000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 14,
+    "repo_name": "issues.apache.org",
+    "project_name": "Hadoop Common",
+    "issue_id": "12419640",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:00:06.700467Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Hadoop Common\",\n\"issue_id\": \"12419640\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns a functional limitation in TupleWritable, not a security concern.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10213437100,
+      "load_duration": 8137900,
+      "prompt_eval_count": 2060,
+      "prompt_eval_cached_count": 1833,
+      "prompt_eval_duration": 2076391999,
+      "eval_count": 77,
+      "eval_duration": 8114233000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 15,
+    "repo_name": "issues.apache.org",
+    "project_name": "Kylin",
+    "issue_id": "13097891",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:00:23.8810123Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Kylin\",\n\"issue_id\": \"13097891\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes a Kerberos permissions problem when building a cube, which could potentially lead to unauthorized access.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 17175268300,
+      "load_duration": 7064100,
+      "prompt_eval_count": 2757,
+      "prompt_eval_cached_count": 1843,
+      "prompt_eval_duration": 7367022000,
+      "eval_count": 85,
+      "eval_duration": 9784517000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 16,
+    "repo_name": "issues.apache.org",
+    "project_name": "Wicket",
+    "issue_id": "13165339",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:00:34.2173829Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Wicket\",\n\"issue_id\": \"13165339\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns the propagation of events to behaviors, which does not directly relate to software security.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10331949600,
+      "load_duration": 7215900,
+      "prompt_eval_count": 2079,
+      "prompt_eval_cached_count": 1843,
+      "prompt_eval_duration": 2161039000,
+      "eval_count": 78,
+      "eval_duration": 8148856000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 17,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "27410",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:00:47.5081488Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Framework\",\n\"issue_id\": \"27410\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue describes a compilation error related to generic types and aspect weaving, which does not indicate a security concern.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 13285354300,
+      "load_duration": 6874700,
+      "prompt_eval_count": 2386,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 4538267000,
+      "eval_count": 80,
+      "eval_duration": 8727554000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 18,
+    "repo_name": "issues.redhat.com",
+    "project_name": "Errai",
+    "issue_id": "12427592",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:03:05.2585732Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\", \"project_name\": \"Errai\", \"issue_id\": \"12427592\", \"classification\": \"IMPLICIT_SECURITY\", \"justification\": \"The issue describes a problem with Seam 3 modules and Errai-cdi, which could potentially allow unauthorized access if an attacker can manipulate the dependencies.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 137744823600,
+      "load_duration": 7991000,
+      "prompt_eval_count": 12629,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 108104041000,
+      "eval_count": 92,
+      "eval_duration": 29593068000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 19,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Software Cloud",
+    "issue_id": "782931",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:03:15.3048625Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Jira Software Cloud\",\n\"issue_id\": \"782931\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns routine functional improvements and does not state or reasonably imply security relevance.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10040520700,
+      "load_duration": 7106600,
+      "prompt_eval_count": 1962,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1399012000,
+      "eval_count": 78,
+      "eval_duration": 7948258000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 20,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Security",
+    "issue_id": "43115",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:03:26.5054583Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Security\",\n\"issue_id\": \"43115\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue concerns a potential security vulnerability due to a method being protected final, which contradicts the javadoc comment suggesting it should be modifiable.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 11170785500,
+      "load_duration": 8341000,
+      "prompt_eval_count": 2014,
+      "prompt_eval_cached_count": 1834,
+      "prompt_eval_duration": 1673381000,
+      "eval_count": 90,
+      "eval_duration": 9478582000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 21,
+    "repo_name": "issues.apache.org",
+    "project_name": "Flink",
+    "issue_id": "12783177",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:03:36.7647847Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Flink\",\n\"issue_id\": \"12783177\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue does not state or reasonably imply security relevance, as it concerns the addition of a machine learning algorithm.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10253525500,
+      "load_duration": 8107700,
+      "prompt_eval_count": 1996,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1671954000,
+      "eval_count": 81,
+      "eval_duration": 8560870000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 22,
+    "repo_name": "issues.redhat.com",
+    "project_name": "WINDUP - Red Hat Application Migration Toolkit",
+    "issue_id": "12555088",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:03:48.326058Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"WINDUP - Red Hat Application Migration Toolkit\",\n\"issue_id\": \"12555088\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes a multithreaded decompilation, which could potentially lead to security vulnerabilities if not properly managed.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 11536128300,
+      "load_duration": 11454100,
+      "prompt_eval_count": 1965,
+      "prompt_eval_cached_count": 1833,
+      "prompt_eval_duration": 1475345000,
+      "eval_count": 95,
+      "eval_duration": 10034258000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 23,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Bitbucket Cloud",
+    "issue_id": "1389309",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:03:59.7499424Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Bitbucket Cloud\",\n\"issue_id\": \"1389309\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns the update of .NETCore SDK for building applications, which is a routine functional task and not security-related.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 11400685900,
+      "load_duration": 7182600,
+      "prompt_eval_count": 2066,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 2109103000,
+      "eval_count": 88,
+      "eval_duration": 9273075000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 24,
+    "repo_name": "issues.apache.org",
+    "project_name": "Felix",
+    "issue_id": "12437519",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:04:09.5076518Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Felix\",\n\"issue_id\": \"12437519\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue does not state or reasonably imply security relevance, as it concerns a functional bug in the boot delegation routine.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 9751669200,
+      "load_duration": 7816200,
+      "prompt_eval_count": 1935,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1122346000,
+      "eval_count": 84,
+      "eval_duration": 8610394000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 25,
+    "repo_name": "issues.redhat.com",
+    "project_name": "FeedHenry",
+    "issue_id": "12701646",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:04:18.3278031Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"FeedHenry\",\n\"issue_id\": \"12701646\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue summary and description do not indicate any security-related problem, task, or consequence.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 8801445700,
+      "load_duration": 6530800,
+      "prompt_eval_count": 1899,
+      "prompt_eval_cached_count": 1833,
+      "prompt_eval_duration": 822655000,
+      "eval_count": 79,
+      "eval_duration": 7962338000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 26,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Software Server and Data Center",
+    "issue_id": "90781",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:04:28.4322815Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n \"project_name\": \"Jira Software Server and Data Center\",\n \"issue_id\": \"90781\",\n \"classification\": \"NON_SECURITY\",\n \"justification\": \"The issue does not state or reasonably imply security relevance, as it concerns a functional bug related to the display of new cards.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10076063100,
+      "load_duration": 6893800,
+      "prompt_eval_count": 1902,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 838002000,
+      "eval_count": 89,
+      "eval_duration": 9219922000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 27,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring for Apache Hadoop",
+    "issue_id": "44780",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:04:42.5886739Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring for Apache Hadoop\",\n\"issue_id\": \"44780\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes a potential security risk due to incorrect file handling, which could lead to unauthorized access or file not found errors.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 14151085100,
+      "load_duration": 8227000,
+      "prompt_eval_count": 2394,
+      "prompt_eval_cached_count": 1834,
+      "prompt_eval_duration": 4481876000,
+      "eval_count": 88,
+      "eval_duration": 9645267000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 28,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Cloud",
+    "issue_id": "409839",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:04:55.0690504Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Jira Cloud\",\n\"issue_id\": \"409839\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes a security token requirement for accessing Salesforce, which could potentially be bypassed by non-sysadmin users.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 12474980000,
+      "load_duration": 11522800,
+      "prompt_eval_count": 2205,
+      "prompt_eval_cached_count": 1834,
+      "prompt_eval_duration": 3029972000,
+      "eval_count": 89,
+      "eval_duration": 9422655000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 29,
+    "repo_name": "issues.redhat.com",
+    "project_name": "Tools (JBoss Tools)",
+    "issue_id": "12681143",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:05:12.2434158Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"Tools (JBoss Tools)\",\n\"issue_id\": \"12681143\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue describes a new and noteworthy feature for a software update, which is not security-related.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 17168708000,
+      "load_duration": 7619900,
+      "prompt_eval_count": 2731,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 7403900000,
+      "eval_count": 86,
+      "eval_duration": 9744411000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 30,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "22407",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:05:21.7651587Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Framework\",\n\"issue_id\": \"22407\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue describes a functional problem with the handling of JarURLConnection, which does not indicate a security concern.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 9515010400,
+      "load_duration": 6975300,
+      "prompt_eval_count": 1985,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1416997000,
+      "eval_count": 79,
+      "eval_duration": 8080568000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 31,
+    "repo_name": "issues.redhat.com",
+    "project_name": "FUSE Mediation Router",
+    "issue_id": "12525139",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:06:07.0920978Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"FUSE Mediation Router\",\n\"issue_id\": \"12525139\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue does not explicitly or implicitly state security relevance, as it concerns missing field in RestResources class in Camel salesforce component.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 45298841400,
+      "load_duration": 7532800,
+      "prompt_eval_count": 5308,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 29030675000,
+      "eval_count": 92,
+      "eval_duration": 16241902000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 32,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Security",
+    "issue_id": "29798",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:06:16.3216588Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Security\",\n\"issue_id\": \"29798\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns a broken link to the tutorial source code, which does not involve security.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 9223634500,
+      "load_duration": 7633400,
+      "prompt_eval_count": 1962,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1459620000,
+      "eval_count": 74,
+      "eval_duration": 7442602000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 33,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "67257",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:06:30.1795447Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Framework\",\n\"issue_id\": \"67257\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes a potential string index out-of-bounds exception, which could lead to unpredictable behavior or security vulnerabilities.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 13841609700,
+      "load_duration": 9221100,
+      "prompt_eval_count": 2392,
+      "prompt_eval_cached_count": 1845,
+      "prompt_eval_duration": 4441550000,
+      "eval_count": 86,
+      "eval_duration": 9377333000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 34,
+    "repo_name": "issues.apache.org",
+    "project_name": "Apache Whirr (retired)",
+    "issue_id": "12513957",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:06:39.8639652Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Apache Whirr (retired)\",\n\"issue_id\": \"12513957\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes the addition of a security group option, which could be related to network security.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 9677340500,
+      "load_duration": 6952900,
+      "prompt_eval_count": 1903,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 848280000,
+      "eval_count": 85,
+      "eval_duration": 8812074000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 35,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Batch",
+    "issue_id": "46246",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:06:48.8049951Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Batch\",\n\"issue_id\": \"46246\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue describes a performance issue related to the storage of StepExecutionContexts, not a security concern.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 8911685200,
+      "load_duration": 8683200,
+      "prompt_eval_count": 1941,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1064826000,
+      "eval_count": 77,
+      "eval_duration": 7828078000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 36,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Server and Data Center",
+    "issue_id": "19702",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:07:09.6236118Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Jira Server and Data Center\",\n\"issue_id\": \"19702\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue does not involve security-related terminology, and the error message does not indicate a security vulnerability or consequence.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 20801406200,
+      "load_duration": 8219600,
+      "prompt_eval_count": 3106,
+      "prompt_eval_cached_count": 1834,
+      "prompt_eval_duration": 10130520000,
+      "eval_count": 87,
+      "eval_duration": 10650651000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 37,
+    "repo_name": "issues.apache.org",
+    "project_name": "Solr",
+    "issue_id": "13176938",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:07:19.7586938Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Solr\",\n\"issue_id\": \"13176938\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns a functional problem with asserts failing due to connection issues, which does not have a direct security implication.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10115551400,
+      "load_duration": 8391900,
+      "prompt_eval_count": 1971,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1438631000,
+      "eval_count": 84,
+      "eval_duration": 8655980000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 38,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "31824",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:08:07.5924337Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Framework\",\n\"issue_id\": \"31824\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue involves a type mismatch that could potentially allow unauthorized access or manipulation of the request.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 47827250500,
+      "load_duration": 7028700,
+      "prompt_eval_count": 5768,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 33147406000,
+      "eval_count": 80,
+      "eval_duration": 14649626000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 39,
+    "repo_name": "issues.apache.org",
+    "project_name": "Qpid",
+    "issue_id": "12662925",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:08:17.4440884Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Qpid\",\n\"issue_id\": \"12662925\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns the encoding of dynamic languages, but it does not explicitly or implicitly state security relevance.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 9843926700,
+      "load_duration": 6898200,
+      "prompt_eval_count": 1944,
+      "prompt_eval_cached_count": 1843,
+      "prompt_eval_duration": 1180510000,
+      "eval_count": 80,
+      "eval_duration": 8200161000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 40,
+    "repo_name": "issues.apache.org",
+    "project_name": "Oozie",
+    "issue_id": "12659745",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:08:28.0994449Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.apache.org\",\n\"project_name\": \"Oozie\",\n\"issue_id\": \"12659745\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue does not state or reasonably imply security relevance, as it concerns table partitioning and database purging, which are non-security related tasks.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10649161600,
+      "load_duration": 6505800,
+      "prompt_eval_count": 1950,
+      "prompt_eval_cached_count": 1843,
+      "prompt_eval_duration": 1099837000,
+      "eval_count": 91,
+      "eval_duration": 9530698000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 41,
+    "repo_name": "issues.redhat.com",
+    "project_name": "Tools (JBoss Tools)",
+    "issue_id": "12685899",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:08:36.9344074Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"Tools (JBoss Tools)\",\n\"issue_id\": \"12685899\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue summary does not indicate a security-related problem or consequence.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 8828588500,
+      "load_duration": 10221700,
+      "prompt_eval_count": 1904,
+      "prompt_eval_cached_count": 1833,
+      "prompt_eval_duration": 856154000,
+      "eval_count": 77,
+      "eval_duration": 7946997000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 42,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Server and Data Center",
+    "issue_id": "34454",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:09:12.3383214Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Jira Server and Data Center\",\n\"issue_id\": \"34454\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue does not explicitly or implicitly state security relevance, as it concerns a Word export view failing in Websphere.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 35395859000,
+      "load_duration": 8128400,
+      "prompt_eval_count": 4537,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 22136148000,
+      "eval_count": 88,
+      "eval_duration": 13229461000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 43,
+    "repo_name": "issues.redhat.com",
+    "project_name": "OpenShift Builds",
+    "issue_id": "12999164",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:09:27.7768519Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"OpenShift Builds\",\n\"issue_id\": \"12999164\",\n\"classification\": \"IMPLICIT_SECURITY\",\n\"justification\": \"The issue describes a security concern about running root containers without user namespaces, which increases the attack surface of a cluster.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 15432566900,
+      "load_duration": 6454300,
+      "prompt_eval_count": 2515,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 5513689000,
+      "eval_count": 87,
+      "eval_duration": 9696288000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 44,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Confluence Cloud",
+    "issue_id": "863915",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:09:38.3427383Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Confluence Cloud\",\n\"issue_id\": \"863915\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns a functional bug related to animating PNG files on Chrome desktop, which does not indicate a security-related problem.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10559241200,
+      "load_duration": 7070800,
+      "prompt_eval_count": 1965,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1394041000,
+      "eval_count": 88,
+      "eval_duration": 9145020000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 45,
+    "repo_name": "issues.redhat.com",
+    "project_name": "JBoss Enterprise Application Platform",
+    "issue_id": "12721035",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:09:48.5267083Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"JBoss Enterprise Application Platform\",\n\"issue_id\": \"12721035\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue describes a functional problem with JSP compilation, not a security-related issue.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10154903600,
+      "load_duration": 7118200,
+      "prompt_eval_count": 2002,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 1695485000,
+      "eval_count": 81,
+      "eval_duration": 8441655000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 46,
+    "repo_name": "issues.redhat.com",
+    "project_name": "WildFly Elytron",
+    "issue_id": "14379519",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:10:01.7453028Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"issues.redhat.com\",\n\"project_name\": \"WildFly Elytron\",\n\"issue_id\": \"14379519\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue does not state or reasonably imply security relevance. It concerns a feature enhancement for the blog search functionality.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 13211630600,
+      "load_duration": 8704100,
+      "prompt_eval_count": 2249,
+      "prompt_eval_cached_count": 1844,
+      "prompt_eval_duration": 3413200000,
+      "eval_count": 88,
+      "eval_duration": 9777754000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 47,
+    "repo_name": "jira.spring.io",
+    "project_name": "Spring Framework",
+    "issue_id": "56713",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:10:13.7053736Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.spring.io\",\n\"project_name\": \"Spring Framework\",\n\"issue_id\": \"56713\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue concerns a poor error message in the Jackson parsing, which is not directly related to security.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 11927800100,
+      "load_duration": 9300400,
+      "prompt_eval_count": 2263,
+      "prompt_eval_cached_count": 1831,
+      "prompt_eval_duration": 3445148000,
+      "eval_count": 78,
+      "eval_duration": 8457267000
+    },
+    "status": "ok"
+  },
+  {
+    "record": 48,
+    "repo_name": "jira.atlassian.com",
+    "project_name": "Jira Software Server and Data Center",
+    "issue_id": "583869",
+    "response": {
+      "model": "mistral:7b-instruct-v0.3-q4_K_M",
+      "created_at": "2026-12-28T13:10:37.4849379Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"repo_name\": \"jira.atlassian.com\",\n\"project_name\": \"Jira Software Server and Data Center\",\n\"issue_id\": \"583869\",\n\"classification\": \"NON_SECURITY\",\n\"justification\": \"The issue describes a problem with old data affecting bulk move operations, which does not indicate a security concern.\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 23773209400,
+      "load_duration": 8078300,
+      "prompt_eval_count": 3447,
+      "prompt_eval_cached_count": 1834,
+      "prompt_eval_duration": 12899043000,
+      "eval_count": 85,
+      "eval_duration": 10852163000
+    },
+    "status": "ok"
+  }
+]
