@@ -9,8 +9,8 @@ SAMPLE_SIZE = 200
 RANDOM_SEED = 42
 
 def records(path):
-    with path.open(encoding='utf-8-sig') as f:
-        return json.load(f)
+    with open(path, "r", encoding="utf-8-sig", newline="") as f:
+        return json.load(f, strict=False)
 
 def main(paths):
     out = Path('Main_Sample')
