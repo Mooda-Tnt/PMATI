@@ -31,3 +31,13 @@ Place [ids.py](./ids.py) in the same directory as [select_main_sample.py](./sele
 ### Note
 
 - To reproduce the same sample, provide the JSON files to the sampling script in the exact order specified above.
+
+## Sample Preprocessing
+
+### Execution Command
+
+Run [preprocessing.py](./preprocessing.py) in PowerShell to preprocess the generated sample before submitting it to the LLM.
+
+```powershell
+python .\preprocessing.py .\Main_Sample\final_entries.json .\Main_Sample\preprocessed_entries.json
+```
