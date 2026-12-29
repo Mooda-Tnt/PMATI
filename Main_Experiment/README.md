@@ -14,7 +14,7 @@ To generate the samples to be provided to the LLM during the Main study, the cor
 
 ### Execution Command
 
-Run the following command in PowerShell from the directory containing the script and the eight input JSON files:
+Place [ids.py](./ids.py) in the same directory as [select_main_sample.py](./select_main_sample.py). Each input JSON file should contain an array of issue records. Run the following command in PowerShell from the directory containing the script and the eight input JSON files:
 
 ```powershell
     python .\select_main_sample.py `
