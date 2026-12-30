@@ -1,0 +1,182 @@
+﻿python : Record 4 (948175) failed - Ollama HTTP 400 - {"error":"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context 
+length"}
+At line:1 char:1
++ python -u .\mistral_pilot.py --json .\preprocessed_entries.json --out ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Record 4 (94817...ontext length"}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Processed 10/1600
+Processed 20/1600
+Processed 30/1600
+Processed 40/1600
+Processed 50/1600
+Processed 60/1600
+Processed 70/1600
+Processed 80/1600
+Processed 90/1600
+Processed 100/1600
+Processed 110/1600
+Record 111 (12981967) failed - Ollama HTTP 400 - {"error":"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context 
+length"}
+Record 119 (13286080) failed - Ollama HTTP 400 - {"error":"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context 
+length"}
+Processed 120/1600
+Processed 130/1600
+Processed 140/1600
+Processed 150/1600
+Processed 160/1600
+Processed 170/1600
+Processed 180/1600
+Processed 190/1600
+Processed 200/1600
+Processed 210/1600
+Processed 220/1600
+Processed 230/1600
+Processed 240/1600
+Processed 250/1600
+Processed 260/1600
+Processed 270/1600
+Processed 280/1600
+Processed 290/1600
+Processed 300/1600
+Processed 310/1600
+Processed 320/1600
+Processed 330/1600
+Processed 340/1600
+Processed 350/1600
+Processed 360/1600
+Processed 370/1600
+Processed 380/1600
+Record 389 (13271218) failed - Ollama HTTP 400 - {"error":"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context 
+length"}
+Processed 390/1600
+Processed 400/1600
+Processed 410/1600
+Processed 420/1600
+Processed 430/1600
+Processed 440/1600
+Processed 450/1600
+Processed 460/1600
+Processed 470/1600
+Processed 480/1600
+Record 482 (162095) failed - Ollama HTTP 400 - {"error":"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context length"}
+Processed 490/1600
+Processed 500/1600
+Processed 510/1600
+Processed 520/1600
+Processed 530/1600
+Processed 540/1600
+Processed 550/1600
+Processed 560/1600
+Processed 570/1600
+Processed 580/1600
+Processed 590/1600
+Processed 600/1600
+Processed 610/1600
+Processed 620/1600
+Processed 630/1600
+Processed 640/1600
+Record 650 (73631) failed - Ollama HTTP 400 - {"error":"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context length"}
+Processed 650/1600
+Processed 660/1600
+Record 666 (324653) failed - Ollama HTTP 400 - {"error":"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context length"}
+Processed 670/1600
+Processed 680/1600
+Processed 690/1600
+Processed 700/1600
+Processed 710/1600
+Processed 720/1600
+Processed 730/1600
+Processed 740/1600
+Processed 750/1600
+Processed 760/1600
+Processed 770/1600
+Processed 780/1600
+Processed 790/1600
+Processed 800/1600
+Processed 810/1600
+Processed 820/1600
+Processed 830/1600
+Processed 840/1600
+Processed 850/1600
+Processed 860/1600
+Processed 870/1600
+Processed 880/1600
+Record 883 (72904) failed - Ollama HTTP 400 - {"error":"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context length"}
+Processed 890/1600
+Processed 900/1600
+Processed 910/1600
+Processed 920/1600
+Processed 930/1600
+Processed 940/1600
+Processed 950/1600
+Processed 960/1600
+Processed 970/1600
+Processed 980/1600
+Processed 990/1600
+Processed 1000/1600
+Processed 1010/1600
+Processed 1020/1600
+Processed 1030/1600
+Processed 1040/1600
+Processed 1050/1600
+Processed 1060/1600
+Processed 1070/1600
+Processed 1080/1600
+Processed 1090/1600
+Processed 1100/1600
+Processed 1110/1600
+Processed 1120/1600
+Processed 1130/1600
+Processed 1140/1600
+Processed 1150/1600
+Processed 1160/1600
+Processed 1170/1600
+Processed 1180/1600
+Processed 1190/1600
+Processed 1200/1600
+Processed 1210/1600
+Processed 1220/1600
+Processed 1230/1600
+Processed 1240/1600
+Processed 1250/1600
+Processed 1260/1600
+Processed 1270/1600
+Processed 1280/1600
+Processed 1290/1600
+Processed 1300/1600
+Processed 1310/1600
+Processed 1320/1600
+Processed 1330/1600
+Processed 1340/1600
+Processed 1350/1600
+Processed 1360/1600
+Processed 1370/1600
+Processed 1380/1600
+Record 1388 (13222517) failed - Ollama HTTP 400 - {"error":"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context 
+length"}
+Processed 1390/1600
+Processed 1400/1600
+Processed 1410/1600
+Processed 1420/1600
+Processed 1430/1600
+Processed 1440/1600
+Processed 1450/1600
+Processed 1460/1600
+Processed 1470/1600
+Processed 1480/1600
+Processed 1490/1600
+Processed 1500/1600
+Processed 1510/1600
+Processed 1520/1600
+Processed 1530/1600
+Processed 1540/1600
+Processed 1550/1600
+Processed 1560/1600
+Processed 1570/1600
+Processed 1580/1600
+Processed 1590/1600
+Processed 1600/1600
+9 of 1600 calls failed.
+Total elapsed time: 06.56.10
